@@ -1,7 +1,249 @@
 {
-  "updated": "2026-11-28T05:00:00.780697+00:00",
-  "total": 3062,
+  "updated": "2026-11-29T03:48:39.694591+00:00",
+  "total": 3075,
   "articles": [
+    {
+      "id": "f50b5761ab57",
+      "title": "제주 둠비는 끓인 콩물에 바닷물을 넣어 굳혔다",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=413183",
+      "source": "비건뉴스",
+      "lang": "ko",
+      "category": "식재료·원료",
+      "is_cvs": false,
+      "summary": [
+        "제주 전통 두부 '둠비'의 제조 방식과 역사적 기록 조명",
+        "끓인 콩물에 바닷물을 간수로 사용하는 전통 방식의 특징"
+      ],
+      "keywords": [
+        "둠비",
+        "콩",
+        "바닷물"
+      ],
+      "kw_cats": {
+        "둠비": "food_cat",
+        "콩": "ingredient",
+        "바닷물": "ingredient"
+      },
+      "date": "2026-11-29T03:18:46+00:00"
+    },
+    {
+      "id": "8d0c754e07e2",
+      "title": "소금 없이 한 장씩 양념하는 가을 갓쌈김치",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=413175",
+      "source": "비건뉴스",
+      "lang": "ko",
+      "category": "식재료·원료",
+      "is_cvs": false,
+      "summary": [
+        "갓잎을 소금에 절이지 않고 양념을 한 장씩 얹어 담그는 전통 방식의 갓쌈김치 소개",
+        "보랏빛이 도는 싱싱한 갓잎을 활용한 가을철 특색 있는 김치 조리법"
+      ],
+      "keywords": [
+        "갓쌈김치",
+        "갓잎"
+      ],
+      "kw_cats": {
+        "갓쌈김치": "food_cat",
+        "갓잎": "ingredient"
+      },
+      "date": "2026-11-29T03:05:39+00:00"
+    },
+    {
+      "id": "0437b0b67175",
+      "title": "머윗대찜 국물은 쌀가루로 걸쭉하게",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=413172",
+      "source": "비건뉴스",
+      "lang": "ko",
+      "category": "식재료·원료",
+      "is_cvs": false,
+      "summary": [
+        "머윗대찜의 농도 조절을 위해 들깻가루와 쌀가루를 활용하는 조리법 제시",
+        "농촌진흥청 국립식량과학원 자료를 기반으로 한 전통향토음식 레시피 정보"
+      ],
+      "keywords": [
+        "머윗대",
+        "들깻가루",
+        "쌀가루"
+      ],
+      "kw_cats": {
+        "머윗대": "ingredient",
+        "들깻가루": "ingredient",
+        "쌀가루": "ingredient"
+      },
+      "date": "2026-11-29T02:57:48+00:00"
+    },
+    {
+      "id": "9c4256b19919",
+      "title": "“말린 호박 먼저 불려요”…호박오가리 볶음 밑반찬",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=413166",
+      "source": "비건뉴스",
+      "lang": "ko",
+      "category": "식재료·원료",
+      "is_cvs": false,
+      "summary": [
+        "호박오가리를 활용한 겨울철 밑반찬 조리법 소개",
+        "호박오가리 불리기부터 간장, 들기름을 활용한 기본 양념 레시피 제시"
+      ],
+      "keywords": [
+        "호박오가리"
+      ],
+      "kw_cats": {
+        "호박오가리": "ingredient"
+      },
+      "date": "2026-11-29T02:45:43+00:00"
+    },
+    {
+      "id": "e89b917fda7a",
+      "title": "가금류 도축장도 스마트 HACCP 시대…축산물 생산단계 디지털 위생관리 기반 완성",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36487",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "가금류 도축장에 IoT 기반 스마트 HACCP 시스템 도입으로 디지털 위생관리 체계 구축",
+        "정부, 도축장의 스마트 HACCP 도입 촉진을 위해 사업장당 최대 1억원 구축 비용 지원"
+      ],
+      "keywords": [
+        "가금류",
+        "HACCP"
+      ],
+      "kw_cats": {
+        "가금류": "ingredient",
+        "HACCP": "trend"
+      },
+      "date": "2026-11-29T02:00:00+00:00"
+    },
+    {
+      "id": "18c301457876",
+      "title": "2027년 농림식품 R&D 1조90억원 투자 추진…피지컬 AI·첨단바이오 집중 육성",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36486",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "2027년까지 농림식품 R&D 분야에 1조 90억 원 규모의 대규모 예산 투자 추진",
+        "피지컬 AI 및 첨단바이오 기술을 활용한 농산업 혁신과 기후변화 대응 기반 마련"
+      ],
+      "keywords": [
+        "피지컬 AI",
+        "첨단바이오"
+      ],
+      "kw_cats": {
+        "피지컬 AI": "trend",
+        "첨단바이오": "ingredient"
+      },
+      "date": "2026-11-29T02:00:00+00:00"
+    },
+    {
+      "id": "2d0ec8ba9d5f",
+      "title": "국산 건기식 소재 71종·특허기술 106건 한눈에…농진청, 기술이전·사업화 촉진",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36485",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "식재료·원료",
+      "is_cvs": false,
+      "summary": [
+        "농촌진흥청, 국산 농식품 자원 활용 기능성 소재 기술정보 플랫폼 구축",
+        "AI 기반 특허·사업화 분석 정보 제공으로 건기식 기업의 신제품 개발 및 산업화 촉진"
+      ],
+      "keywords": [
+        "건강기능식품 소재",
+        "국산 농식품 자원"
+      ],
+      "kw_cats": {
+        "건강기능식품 소재": "ingredient",
+        "국산 농식품 자원": "ingredient"
+      },
+      "date": "2026-11-29T02:00:00+00:00"
+    },
+    {
+      "id": "82cf89ad3b2d",
+      "title": "복부 수술 뒤 가스 배출을 묻는 이유는 장운동 확인",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=413161",
+      "source": "비건뉴스",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "복부 수술 후 가스 배출은 장운동 정상화 여부를 판단하는 핵심 지표",
+        "장운동 지연 시 복부 팽만, 통증, 구토 등 소화기 관련 합병증 발생 가능"
+      ],
+      "keywords": [
+        "가스",
+        "복부",
+        "수술",
+        "배출",
+        "장운동"
+      ],
+      "kw_cats": {},
+      "date": "2026-11-29T01:58:44+00:00"
+    },
+    {
+      "id": "58bef7f4c6a6",
+      "title": "한시 인정 식품원료, 사용처·사용량 변경 신청 확대 추진",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=413160",
+      "source": "비건뉴스",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "식약처, 한시적 식품원료의 사용처 및 사용량 변경 신청 확대 추진",
+        "안전성 영향 없는 범위 내 제조방법·제조업체 변경 허용 및 30일 내 처리 규정 마련"
+      ],
+      "keywords": [
+        "식품원료"
+      ],
+      "kw_cats": {
+        "식품원료": "ingredient"
+      },
+      "date": "2026-11-29T01:58:30+00:00"
+    },
+    {
+      "id": "fdce963d09cc",
+      "title": "[우마이 일본] 120년전 양식당 밀린 노포의 반격 ‘카레우동’",
+      "url": "https://cooknchefnews.com/news/view/1065585656890236",
+      "source": "쿡앤셰프",
+      "lang": "ko",
+      "category": "소비자·시장",
+      "is_cvs": false,
+      "summary": [
+        "일본의 전통적인 식문화인 카레우동의 기원과 대중적 인식 분석",
+        "퓨전 요리로 인식되던 카레우동의 역사적 배경 및 외식 트렌드 조명"
+      ],
+      "keywords": [
+        "카레우동",
+        "일본식"
+      ],
+      "kw_cats": {
+        "카레우동": "food_cat",
+        "일본식": "trend"
+      },
+      "date": "2026-11-28T06:01:47+00:00"
+    },
+    {
+      "id": "a4a64cbc8960",
+      "title": "[정용선의 ‘알짜 돈지식’] (7) 필수 증여상식",
+      "url": "https://cooknchefnews.com/news/view/1065587174167892",
+      "source": "쿡앤셰프",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "자녀 대상 증여 시 10년간 5,000만 원 및 결혼·출산 시 1억 원의 비과세 한도 활용",
+        "가족 간 금전 대여 시 이자 차액이 연 1,000만 원 미만일 경우 증여세 과세 제외"
+      ],
+      "keywords": [
+        "정용선",
+        "알짜",
+        "돈지식",
+        "필수",
+        "증여상식"
+      ],
+      "kw_cats": {},
+      "date": "2026-11-28T06:00:07+00:00"
+    },
     {
       "id": "5d0dad88f03b",
       "title": "제주 생표고 양념구이, 간장 입혀 석쇠에 굽는다",
@@ -207,6 +449,28 @@
       "date": "2026-11-27T16:13:35.459000+00:00"
     },
     {
+      "id": "0c54278bad5e",
+      "title": "AI 기반 근적외선 센서, 식품 공장 내 식물성 알레르기 유발물질 검사 기술 개발",
+      "url": "https://www.foodingredientsfirst.com/news/deusto-ai-food-allergen-screening.html",
+      "source": "Food Ingredients First",
+      "lang": "en",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "스페인 데우스토 대학 연구팀이 AI와 근적외선 기술을 결합한 식품 알레르기 검사 프로토타입 개발",
+        "식품 공장, 유통 센터, 학교 급식소 등에서 신속하고 효율적인 식품 안전 검사를 수행하는 것이 목표"
+      ],
+      "keywords": [
+        "식품 안전",
+        "알레르기"
+      ],
+      "kw_cats": {
+        "식품 안전": "trend",
+        "알레르기": "trend"
+      },
+      "date": "2026-11-27T14:16:00+00:00"
+    },
+    {
       "id": "b10e2753009a",
       "title": "[인사] 농림축산식품부",
       "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36484",
@@ -297,6 +561,25 @@
         "건강기능식품": "food_cat"
       },
       "date": "2026-11-27T13:52:00+00:00"
+    },
+    {
+      "id": "92ff51e59197",
+      "title": "국제 식품 사기 단속, 글로벌 공급망의 취약성 드러내",
+      "url": "https://www.foodingredientsfirst.com/news/global-food-fraud-operation-opson.html",
+      "source": "Food Ingredients First",
+      "lang": "en",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "국제적인 식품 사기 단속 결과 57개국에서 8,700만 달러 규모의 불법 식품 적발",
+        "글로벌 식품 및 음료 공급망 전반에 걸친 범죄 조직의 정교한 개입과 취약성 확인"
+      ],
+      "keywords": [
+        "Food",
+        "US"
+      ],
+      "kw_cats": {},
+      "date": "2026-11-27T13:25:00+00:00"
     },
     {
       "id": "32f2ae14b1aa",
