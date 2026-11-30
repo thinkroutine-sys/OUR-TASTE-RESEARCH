@@ -1,7 +1,1855 @@
 {
-  "updated": "2026-11-29T03:48:39.694591+00:00",
-  "total": 3075,
+  "updated": "2026-11-30T04:40:08.734421+00:00",
+  "total": 3157,
   "articles": [
+    {
+      "id": "eb88ba7e1778",
+      "title": "맥스원이링크, ‘카공플러스’에 커피 매장 운영 경험 접목",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=413841",
+      "source": "비건뉴스",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "맥스원이링크가 학습·업무 공간과 식음료 서비스를 결합한 '카공플러스' 사업 모델 론칭",
+        "계열사의 커피 매장 500개 운영 노하우를 활용해 음료 품질 및 매장 관리 시스템 구축"
+      ],
+      "keywords": [
+        "맥스원이링크",
+        "카공플러스",
+        "카공"
+      ],
+      "kw_cats": {
+        "맥스원이링크": "brand",
+        "카공플러스": "brand",
+        "카공": "trend"
+      },
+      "date": "2026-11-30T04:18:48+00:00"
+    },
+    {
+      "id": "ec4d5b88d881",
+      "title": "고병원성 AI 확산 비상…농식품부, 산란계 농가 방역 강화",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210197",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "겨울철 고병원성 조류인플루엔자(AI) 확산 방지를 위한 방역 강화",
+        "산란계 농가 및 계란 운반 차량 대상 집중 방역 관리 실시"
+      ],
+      "keywords": [
+        "계란"
+      ],
+      "kw_cats": {
+        "계란": "food_cat"
+      },
+      "date": "2026-11-30T04:14:04+00:00"
+    },
+    {
+      "id": "7aa013cfb6c2",
+      "title": "BBQ, 인도 하이데라바드 3호점 오픈…유학 시절 단골이 현지 파트너로",
+      "url": "http://www.foodnews.co.kr/news/articleView.html?idxno=121202",
+      "source": "식품저널",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "제너시스BBQ, 인도 하이데라바드에 3호점 오픈하며 남인도 시장 공략 가속화",
+        "미국 유학 시절 BBQ 단골 고객이었던 현지 기업인이 마스터 프랜차이즈 파트너로 참여"
+      ],
+      "keywords": [
+        "BBQ"
+      ],
+      "kw_cats": {
+        "BBQ": "brand"
+      },
+      "date": "2026-11-30T04:06:10+00:00"
+    },
+    {
+      "id": "4df97c13c367",
+      "title": "CJ제일제당, 생분해성 바이오 소재 ‘PHA’ 인지도 제고 나서",
+      "url": "http://www.foodnews.co.kr/news/articleView.html?idxno=121201",
+      "source": "식품저널",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "CJ제일제당, 생분해성 바이오 소재 'PHA' 인지도 제고를 위한 팝업스토어 'PHA PLANET' 운영",
+        "바닐라코와 협업하여 PHA 소재를 100% 적용한 화장품 용기 공개 및 친환경 소재 접점 확대"
+      ],
+      "keywords": [
+        "PHA",
+        "CJ제일제당",
+        "바닐라코"
+      ],
+      "kw_cats": {
+        "PHA": "ingredient",
+        "CJ제일제당": "brand",
+        "바닐라코": "brand"
+      },
+      "date": "2026-11-30T04:01:18+00:00"
+    },
+    {
+      "id": "f410cad965a6",
+      "title": "해태제과, 경기북부경찰청과 교통 안전 지킴이 ‘꼬마버스 타요’ 선봬",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210202",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "해태제과와 경기북부경찰청이 협업하여 어린이 교통 안전 캠페인 진행",
+        "인기 애니메이션 캐릭터 '꼬마버스 타요'를 활용한 마케팅으로 브랜드 이미지 제고"
+      ],
+      "keywords": [
+        "해태제과",
+        "꼬마버스 타요"
+      ],
+      "kw_cats": {
+        "해태제과": "brand",
+        "꼬마버스 타요": "brand"
+      },
+      "date": "2026-11-30T03:56:07+00:00"
+    },
+    {
+      "id": "389c9782ff60",
+      "title": "'전통다식부터 푸드테크까지' 서울 도시먹거리 국제콘퍼런스 개막",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210201",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "서울시, 제9차 서울 도시먹거리 국제콘퍼런스 개최",
+        "전통 식문화와 푸드테크를 잇는 지속 가능한 먹거리 전략 논의"
+      ],
+      "keywords": [
+        "푸드테크",
+        "전통다식"
+      ],
+      "kw_cats": {
+        "푸드테크": "trend",
+        "전통다식": "food_cat"
+      },
+      "date": "2026-11-30T03:54:29+00:00"
+    },
+    {
+      "id": "2dc4bbcc6501",
+      "title": "“니가 있어서 특별하지 않은 날은 없어\"...투썸플레이스, 아일릿 원희와 ‘스초생’ 캠페인",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210200",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "신제품·NPD",
+      "is_cvs": false,
+      "summary": [
+        "투썸플레이스가 크리스마스 시즌을 맞아 아일릿 원희와 함께 '스초생' 캠페인 광고 공개",
+        "신제품 '크림탑 스초생(크초생)'을 포함한 홀리데이 마케팅 강화"
+      ],
+      "keywords": [
+        "투썸플레이스",
+        "스초생",
+        "크림탑 스초생",
+        "아일릿"
+      ],
+      "kw_cats": {
+        "투썸플레이스": "brand",
+        "스초생": "food_cat",
+        "크림탑 스초생": "food_cat",
+        "아일릿": "brand"
+      },
+      "date": "2026-11-30T03:22:38+00:00"
+    },
+    {
+      "id": "453fc59ea438",
+      "title": "노브랜드 버거, 터미널·휴게소 매장 2년 새 120% 증가",
+      "url": "http://www.foodbank.co.kr/news/articleView.html?idxno=68870",
+      "source": "식품외식경제",
+      "lang": "ko",
+      "category": "채널·유통",
+      "is_cvs": false,
+      "summary": [
+        "노브랜드 버거가 터미널 및 휴게소 등 유동인구가 많은 특수 상권으로 출점을 확대함",
+        "지난 2년 동안 특수 상권 매장 수가 120% 증가하며 입지 다각화 및 가맹 사업 기회 창출 전략 추진"
+      ],
+      "keywords": [
+        "노브랜드 버거",
+        "특수 상권"
+      ],
+      "kw_cats": {
+        "노브랜드 버거": "brand",
+        "특수 상권": "trend"
+      },
+      "date": "2026-11-30T02:54:18+00:00"
+    },
+    {
+      "id": "d03227886dd2",
+      "title": "[신상품] 오뚜기 ‘땅콩 스프레드’ 배스킨라빈스 ‘길리안 헤이즐넛 프랄린’",
+      "url": "http://www.foodnews.co.kr/news/articleView.html?idxno=121200",
+      "source": "식품저널",
+      "lang": "ko",
+      "category": "신제품·NPD",
+      "is_cvs": false,
+      "summary": [
+        "오뚜기, 초코 및 녹차 맛을 더한 땅콩 스프레드 2종 출시",
+        "배스킨라빈스, 벨기에 초콜릿 브랜드 길리안과 협업한 12월 이달의 맛 출시"
+      ],
+      "keywords": [
+        "땅콩 스프레드",
+        "오뚜기",
+        "길리안",
+        "헤이즐넛 프랄린",
+        "배스킨라빈스"
+      ],
+      "kw_cats": {
+        "땅콩 스프레드": "food_cat",
+        "오뚜기": "brand",
+        "길리안": "brand",
+        "헤이즐넛 프랄린": "ingredient",
+        "배스킨라빈스": "brand"
+      },
+      "date": "2026-11-30T02:46:24+00:00"
+    },
+    {
+      "id": "fe1cf0a73575",
+      "title": "샘표 ‘김치앳홈’, 美 대형 슈퍼마켓 체인 ‘크로거’ 입점",
+      "url": "http://www.foodbank.co.kr/news/articleView.html?idxno=68869",
+      "source": "식품외식경제",
+      "lang": "ko",
+      "category": "채널·유통",
+      "is_cvs": false,
+      "summary": [
+        "샘표의 글로벌 DIY 김치 키트 '김치앳홈'이 미국 대형 슈퍼마켓 체인 '크로거' 850개 매장에 입점",
+        "온라인 채널 위주에서 오프라인 대형 유통망으로 판매 채널 확장"
+      ],
+      "keywords": [
+        "김치앳홈",
+        "크로거",
+        "샘표",
+        "DIY 김치 키트"
+      ],
+      "kw_cats": {
+        "김치앳홈": "food_cat",
+        "크로거": "brand",
+        "샘표": "brand",
+        "DIY 김치 키트": "trend"
+      },
+      "date": "2026-11-30T02:38:39+00:00"
+    },
+    {
+      "id": "a810c64ac7a9",
+      "title": "일본 외식산업의 미래를 읽다",
+      "url": "http://www.foodbank.co.kr/news/articleView.html?idxno=68868",
+      "source": "식품외식경제",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "일본 식품·외식산업의 최신 트렌드와 비즈니스 전략을 공유하는 'FABEX 간사이 2026' 개최",
+        "식품 제조, 유통, 외식, 베이커리 등 다양한 분야의 기술과 비즈니스 모델 소개"
+      ],
+      "keywords": [
+        "FABEX 간사이",
+        "외식산업"
+      ],
+      "kw_cats": {
+        "FABEX 간사이": "brand",
+        "외식산업": "trend"
+      },
+      "date": "2026-11-30T02:36:43+00:00"
+    },
+    {
+      "id": "acb3964fdaa6",
+      "title": "[부고] 이현섭 보건신문 부회장 별세",
+      "url": "http://www.foodnews.co.kr/news/articleView.html?idxno=121199",
+      "source": "식품저널",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "이현섭 보건신문 부회장 별세",
+        "12월 1일 발인 및 장지 안내"
+      ],
+      "keywords": [
+        "보건신문"
+      ],
+      "kw_cats": {
+        "보건신문": "brand"
+      },
+      "date": "2026-11-30T02:33:38+00:00"
+    },
+    {
+      "id": "2efe16397e63",
+      "title": "벨기에 초콜릿의 달콤함...배스킨라빈스, 12월 이달의 맛 ‘길리안 헤이즐넛 프랄린’ 출시",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210196",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "신제품·NPD",
+      "is_cvs": false,
+      "summary": [
+        "배스킨라빈스, 벨기에 초콜릿 브랜드 '길리안'과 협업한 12월 이달의 맛 출시",
+        "연말 시즌을 겨냥한 길리안 헤이즐넛 프랄린 활용 디저트 라인업 확대"
+      ],
+      "keywords": [
+        "배스킨라빈스",
+        "길리안",
+        "헤이즐넛 프랄린",
+        "아이스크림"
+      ],
+      "kw_cats": {
+        "배스킨라빈스": "brand",
+        "길리안": "brand",
+        "헤이즐넛 프랄린": "ingredient",
+        "아이스크림": "food_cat"
+      },
+      "date": "2026-11-30T02:31:11+00:00"
+    },
+    {
+      "id": "10d6bb1507ab",
+      "title": "파리바게뜨, 공정거래협약 10년 연속 최우수…상생 모범기업 선정",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210195",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "파리바게뜨, 공정거래협약 10년 연속 최우수 등급 획득",
+        "상생협력 모범사례 발표회에서 상생 경영 성과 인정받아"
+      ],
+      "keywords": [
+        "파리바게뜨"
+      ],
+      "kw_cats": {
+        "파리바게뜨": "brand"
+      },
+      "date": "2026-11-30T02:19:42+00:00"
+    },
+    {
+      "id": "f36b4db24d4d",
+      "title": "매일유업·남양유업, 공정거래협약 대리점 분야 ‘최우수’",
+      "url": "http://www.foodnews.co.kr/news/articleView.html?idxno=121197",
+      "source": "식품저널",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "매일유업과 남양유업이 공정거래협약 대리점 분야 이행평가에서 최우수 기업으로 선정됨",
+        "공정거래위원회의 상생협력 모범사례 발표회를 통해 오리온, CJ제일제당, 파리크라상 등 우수 기업 시상"
+      ],
+      "keywords": [
+        "매일유업",
+        "남양유업",
+        "오리온",
+        "CJ제일제당",
+        "파리크라상"
+      ],
+      "kw_cats": {
+        "매일유업": "brand",
+        "남양유업": "brand",
+        "오리온": "brand",
+        "CJ제일제당": "brand",
+        "파리크라상": "brand"
+      },
+      "date": "2026-11-30T02:10:49+00:00"
+    },
+    {
+      "id": "40f720817190",
+      "title": "[인사] 한국농촌경제연구원",
+      "url": "http://www.foodnews.co.kr/news/articleView.html?idxno=121198",
+      "source": "식품저널",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "한국농촌경제연구원 주요 보직 인사 단행",
+        "농업·농촌·식품유통·글로벌 연구 분야 등 조직 정비"
+      ],
+      "keywords": [
+        "한국농촌경제연구원"
+      ],
+      "kw_cats": {
+        "한국농촌경제연구원": "brand"
+      },
+      "date": "2026-11-30T02:06:23+00:00"
+    },
+    {
+      "id": "1b2c733dc969",
+      "title": "롯데웰푸드, 글로벌 유제품 기업 락탈리스와 베이킹 시연 개최",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210194",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "롯데웰푸드와 글로벌 유제품 기업 락탈리스가 협업하여 베이킹 시연회 개최",
+        "프리미엄 유제품을 활용한 모던 페이스트리 클래스를 통해 B2B 및 전문가 대상 브랜드 마케팅 강화"
+      ],
+      "keywords": [
+        "롯데웰푸드",
+        "락탈리스",
+        "프레지덩",
+        "유제품"
+      ],
+      "kw_cats": {
+        "롯데웰푸드": "brand",
+        "락탈리스": "brand",
+        "프레지덩": "brand",
+        "유제품": "ingredient"
+      },
+      "date": "2026-11-30T02:03:52+00:00"
+    },
+    {
+      "id": "66235619d861",
+      "title": "[특별기고] K-푸드에서 K-헬스로…건강기능식품이 성장동력이다",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210192",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "소비자·시장",
+      "is_cvs": false,
+      "summary": [
+        "식품 소비의 기준이 맛과 편리함에서 건강과 웰니스로 변화",
+        "건강기능식품이 미래 식품 산업의 핵심 성장 동력으로 부상"
+      ],
+      "keywords": [
+        "건강기능식품",
+        "웰니스"
+      ],
+      "kw_cats": {
+        "건강기능식품": "food_cat",
+        "웰니스": "trend"
+      },
+      "date": "2026-11-30T02:01:56+00:00"
+    },
+    {
+      "id": "5e855e45bad8",
+      "title": "농진청, ‘건강기능식품 소재 디렉토리북’ 발간",
+      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201764",
+      "source": "식품음료신문",
+      "lang": "ko",
+      "category": "식재료·원료",
+      "is_cvs": false,
+      "summary": [
+        "농촌진흥청, 보유한 건강기능식품 소재 기술을 정리한 디렉토리북 발간",
+        "근감소증 예방, 인지기능 개선 등 20개 기능성 분야별 소재 정보 체계화"
+      ],
+      "keywords": [
+        "건강기능식품",
+        "기능성 소재",
+        "농촌진흥청"
+      ],
+      "kw_cats": {
+        "건강기능식품": "ingredient",
+        "기능성 소재": "ingredient",
+        "농촌진흥청": "brand"
+      },
+      "date": "2026-11-30T02:00:00+00:00"
+    },
+    {
+      "id": "a29ab98951e4",
+      "title": "한우고기 신선도 변화 스마트폰으로 확인…농진청, ‘스마트 푸드박스’ 개발",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36498",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "농촌진흥청, 한우고기 신선도를 실시간으로 확인하는 '스마트 푸드박스' 개발",
+        "암모니아 농도와 온·습도 센서를 통해 시료 채취 없이 스마트폰으로 품질 관리 가능"
+      ],
+      "keywords": [
+        "한우고기",
+        "스마트 푸드박스"
+      ],
+      "kw_cats": {
+        "한우고기": "food_cat",
+        "스마트 푸드박스": "brand"
+      },
+      "date": "2026-11-30T02:00:00+00:00"
+    },
+    {
+      "id": "e58fa7dc1253",
+      "title": "김치 종류 따라 항균 성분도 다르다…배추김치에 ‘페닐젖산’ 가장 많아",
+      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201768",
+      "source": "식품음료신문",
+      "lang": "ko",
+      "category": "식재료·원료",
+      "is_cvs": false,
+      "summary": [
+        "세계김치연구소가 AI 기술을 활용해 김치 종류별 항균 성분인 '페닐젖산' 생성 특성을 규명함",
+        "김치 종류에 따른 항균 물질 함량 예측 모델을 구축하여 기능성 김치 연구의 기반을 마련함"
+      ],
+      "keywords": [
+        "김치",
+        "페닐젖산",
+        "유산균"
+      ],
+      "kw_cats": {
+        "김치": "food_cat",
+        "페닐젖산": "ingredient",
+        "유산균": "ingredient"
+      },
+      "date": "2026-11-30T01:59:37+00:00"
+    },
+    {
+      "id": "2dbed5bac4d5",
+      "title": "식약처, ‘다회용기 안심세척업소’ 20곳 시범 인증",
+      "url": "http://www.foodnews.co.kr/news/articleView.html?idxno=121195",
+      "source": "식품저널",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "식약처, 다회용기 세척·소독 위생 수준 향상을 위해 ‘다회용기 안심세척업소’ 20곳 시범 인증",
+        "어린이집, 음식점, 축제 등 다회용기 사용 확대에 따른 위생 관리 기준 마련 및 우수 업체 확산 도모"
+      ],
+      "keywords": [
+        "다회용기",
+        "식품의약품안전처"
+      ],
+      "kw_cats": {
+        "다회용기": "trend",
+        "식품의약품안전처": "brand"
+      },
+      "date": "2026-11-30T01:59:07+00:00"
+    },
+    {
+      "id": "f071ad5cdaaf",
+      "title": "농진청-농진원, 기업 맞춤형 ‘건강기능식품 소재 디렉토리북’ 발간",
+      "url": "http://www.foodnews.co.kr/news/articleView.html?idxno=121193",
+      "source": "식품저널",
+      "lang": "ko",
+      "category": "식재료·원료",
+      "is_cvs": false,
+      "summary": [
+        "농촌진흥청과 농진원이 국산 농식품 자원 기반의 건강기능식품 소재 71종을 정리한 디렉토리북 발간",
+        "연구자 중심의 데이터를 기업 실무자가 사업화 가능성을 즉시 검토할 수 있도록 수요자 중심으로 재편"
+      ],
+      "keywords": [
+        "건강기능식품",
+        "농촌진흥청",
+        "한국농업기술진흥원"
+      ],
+      "kw_cats": {
+        "건강기능식품": "ingredient",
+        "농촌진흥청": "brand",
+        "한국농업기술진흥원": "brand"
+      },
+      "date": "2026-11-30T01:59:07+00:00"
+    },
+    {
+      "id": "354985359c69",
+      "title": "5분 원산지 판별부터 10초 AI 쌀 품위 계측까지…‘농장에서 식탁까지’ 지키는 농관원 현장을 가다",
+      "url": "http://www.foodnews.co.kr/news/articleView.html?idxno=121196",
+      "source": "식품저널",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "국립농산물품질관리원이 AI 곡립판별기 및 원산지 판별 키트를 도입해 식품 안전 검사 효율성 제고",
+        "육안 검사에서 과학적 정밀 분석으로 전환하여 원산지 판별 시간 단축 및 판정 정확도 향상"
+      ],
+      "keywords": [
+        "쌀",
+        "돼지고기"
+      ],
+      "kw_cats": {
+        "쌀": "ingredient",
+        "돼지고기": "ingredient"
+      },
+      "date": "2026-11-30T01:58:55+00:00"
+    },
+    {
+      "id": "066db586c8e4",
+      "title": "농업 부산물 ‘왕겨’, 술·식초제조 발효 원료로 사용 허용",
+      "url": "http://www.foodnews.co.kr/news/articleView.html?idxno=121194",
+      "source": "식품저널",
+      "lang": "ko",
+      "category": "식재료·원료",
+      "is_cvs": false,
+      "summary": [
+        "농업 부산물인 '왕겨'가 주류 및 식초 제조용 발효 원료로 식품공전에 등재됨",
+        "전통적 식용 근거와 발효 공정상 기능적 이점이 확인되어 산업적 활용 가능성 확대"
+      ],
+      "keywords": [
+        "왕겨",
+        "발효 원료",
+        "식초",
+        "주류"
+      ],
+      "kw_cats": {
+        "왕겨": "ingredient",
+        "발효 원료": "ingredient",
+        "식초": "ingredient",
+        "주류": "ingredient"
+      },
+      "date": "2026-11-30T01:58:46+00:00"
+    },
+    {
+      "id": "dfd7e2c28fd8",
+      "title": "남양유업, 대리점 공정거래협약 이행평가 첫 ‘최우수’ 등급 획득",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210193",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "남양유업, 2025년 대리점 분야 공정거래협약 이행평가에서 최우수 등급 획득",
+        "공정거래위원회 주관 평가에서 첫 최우수 등급 달성 및 공정거래위원장 표창 수상"
+      ],
+      "keywords": [
+        "남양유업"
+      ],
+      "kw_cats": {
+        "남양유업": "brand"
+      },
+      "date": "2026-11-30T01:57:37+00:00"
+    },
+    {
+      "id": "503e24689f8d",
+      "title": "CJ제일제당, 햇반 30주년 기념 ‘갓 지은 AI디어 공모전’ 진행",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210191",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "CJ제일제당 햇반 출시 30주년 기념 '갓 지은 AI디어 공모전' 성료",
+        "3주간 3,329건의 작품이 접수되며 브랜드에 대한 높은 소비자 관심 확인"
+      ],
+      "keywords": [
+        "햇반",
+        "CJ제일제당"
+      ],
+      "kw_cats": {
+        "햇반": "food_cat",
+        "CJ제일제당": "brand"
+      },
+      "date": "2026-11-30T01:52:48+00:00"
+    },
+    {
+      "id": "caf41bdc73a8",
+      "title": "(사)한국외식업중앙회 경북지회 경산시지부, 이웃돕기 물품 350만 원 상당 기탁",
+      "url": "http://www.kfoodtimes.com/news/articleView.html?idxno=31177",
+      "source": "한국외식신문",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "한국외식업중앙회 경산시지부, 지역사회 취약계층을 위한 백미 100포 기탁",
+        "외식업계의 사회공헌 활동을 통한 지역 상생 및 나눔 문화 확산"
+      ],
+      "keywords": [
+        "한국외식업중앙회"
+      ],
+      "kw_cats": {
+        "한국외식업중앙회": "brand"
+      },
+      "date": "2026-11-30T01:40:00+00:00"
+    },
+    {
+      "id": "8a97cac8bfd6",
+      "title": "식품진흥원·KCL, 친환경 포장 기술 협력…글로벌 환경규제 대응",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210187",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "한국식품산업클러스터진흥원과 한국건설생활환경시험연구원(KCL)이 친환경 포장 기술 협력 체계 구축",
+        "국내 식품기업의 글로벌 환경 규제 대응력 강화 및 친환경 포장 경쟁력 확보"
+      ],
+      "keywords": [
+        "친환경 포장"
+      ],
+      "kw_cats": {
+        "친환경 포장": "trend"
+      },
+      "date": "2026-11-30T01:29:19+00:00"
+    },
+    {
+      "id": "7e4624ae1e46",
+      "title": "화장품 ‘이중턱 개선·중안부 축소’ 광고 못한다…식약처 지침 개정",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210190",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "화장품 표시·광고 가이드라인 개정으로 '이중턱 개선', '중안부 축소' 등 오인 가능 표현 사용 금지",
+        "원료 함량 및 농도 표시 시 완제품 기준 기재 의무화 및 단위 표기 규정 강화"
+      ],
+      "keywords": [
+        "고기능성 원료"
+      ],
+      "kw_cats": {
+        "고기능성 원료": "ingredient"
+      },
+      "date": "2026-11-30T01:28:19+00:00"
+    },
+    {
+      "id": "c38a190c1ecc",
+      "title": "오뚜기·세계로마트, 구매 연계 나눔…판매액 1% 물품 기부",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210189",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "오뚜기와 세계로마트가 협력하여 구매 연계 지역 기부 캠페인 진행",
+        "단순 가격 할인 프로모션에서 벗어나 소비자의 구매가 기부로 이어지는 상생 모델 구축"
+      ],
+      "keywords": [
+        "오뚜기",
+        "세계로마트",
+        "상생"
+      ],
+      "kw_cats": {
+        "오뚜기": "brand",
+        "세계로마트": "brand",
+        "상생": "trend"
+      },
+      "date": "2026-11-30T01:16:16+00:00"
+    },
+    {
+      "id": "f843f4c69bf4",
+      "title": "[리얼푸드] 미국육류수출협회, ‘딜리버리위크 시즌3’ 연다…580여개 매장 참여",
+      "url": "https://www.realfoods.co.kr/article/10953526",
+      "source": "리얼푸드",
+      "lang": "ko",
+      "category": "채널·유통",
+      "is_cvs": false,
+      "summary": [
+        "미국육류수출협회와 배달의민족이 협업하여 ‘딜리버리위크 시즌 3’ 프로모션 진행",
+        "미국산 육류를 활용한 배달 메뉴를 580여 개 매장에서 할인된 가격으로 제공"
+      ],
+      "keywords": [
+        "미국육류수출협회",
+        "배달의민족",
+        "미국산 소고기",
+        "미국산 돼지고기"
+      ],
+      "kw_cats": {
+        "미국육류수출협회": "brand",
+        "배달의민족": "brand",
+        "미국산 소고기": "ingredient",
+        "미국산 돼지고기": "ingredient"
+      },
+      "date": "2026-11-30T01:15:00+00:00"
+    },
+    {
+      "id": "0cfdb74d1d9c",
+      "title": "“대리점과 함께 큰다” 매일유업, 공정거래협약 이행평가 6년 연속 ‘최우수’",
+      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201765",
+      "source": "식품음료신문",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "매일유업, 공정거래협약 이행평가 6년 연속 최우수 등급 획득",
+        "표준대리점계약서 정착 및 대리점 대상 금융·판촉·복지 지원 등 상생협력 성과 인정"
+      ],
+      "keywords": [
+        "매일유업"
+      ],
+      "kw_cats": {
+        "매일유업": "brand"
+      },
+      "date": "2026-11-30T01:02:41+00:00"
+    },
+    {
+      "id": "f47d6a32c5f4",
+      "title": "농식품부, 농진청ㆍ산림청ㆍ검역본부와 2027 농림식품 R&D 합동설명회 12월 8일",
+      "url": "http://www.foodnews.co.kr/news/articleView.html?idxno=121191",
+      "source": "식품저널",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "농식품부 등 4개 기관, 2027년 농림식품 R&D 합동설명회 12월 8일 개최",
+        "2027년 농림식품 R&D 예산 총 1조 90억 원 규모 편성 및 미래 성장동력 확보 추진"
+      ],
+      "keywords": [
+        "농림축산식품부",
+        "농촌진흥청",
+        "산림청",
+        "농림축산검역본부"
+      ],
+      "kw_cats": {
+        "농림축산식품부": "brand",
+        "농촌진흥청": "brand",
+        "산림청": "brand",
+        "농림축산검역본부": "brand"
+      },
+      "date": "2026-11-30T00:55:00+00:00"
+    },
+    {
+      "id": "df5f58f74f77",
+      "title": "가금류 도축장 특화 ‘스마트 해썹 시스템’ 구축…30일부터 가동",
+      "url": "http://www.foodnews.co.kr/news/articleView.html?idxno=121190",
+      "source": "식품저널",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "가금류 도축장 대상 IoT 기반 '스마트 해썹(HACCP) 시스템' 구축 및 본격 가동",
+        "수기 기록 방식에서 자동 전산 기록 체계로 전환하여 위생 관리 투명성 및 데이터 신뢰도 제고"
+      ],
+      "keywords": [
+        "가금류",
+        "도축장",
+        "시스템",
+        "해썹",
+        "스마트"
+      ],
+      "kw_cats": {},
+      "date": "2026-11-30T00:55:00+00:00"
+    },
+    {
+      "id": "5c576b875265",
+      "title": "벼 겉껍질인 ‘왕겨’, 주류‧식초 제조 원료 사용 가능해진다",
+      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201763",
+      "source": "식품음료신문",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "식약처와 농진청, 왕겨를 식품공전 식품원료 목록에 등재",
+        "법적 근거 마련으로 주류 및 식초 제조 시 왕겨 활용 가능"
+      ],
+      "keywords": [
+        "왕겨",
+        "주류",
+        "식초"
+      ],
+      "kw_cats": {
+        "왕겨": "ingredient",
+        "주류": "food_cat",
+        "식초": "food_cat"
+      },
+      "date": "2026-11-30T00:50:34+00:00"
+    },
+    {
+      "id": "82e4be7e8c7b",
+      "title": "[리얼푸드] ‘국중박’ 특별전을 메뉴에…이디야, 특화메뉴 2종",
+      "url": "https://www.realfoods.co.kr/article/10953446",
+      "source": "리얼푸드",
+      "lang": "ko",
+      "category": "신제품·NPD",
+      "is_cvs": false,
+      "summary": [
+        "이디야커피, 국립중앙박물관 특별전 연계 특화메뉴 2종 출시",
+        "스위스 초콜릿과 치즈를 활용한 '스윗 딥 초콜릿' 및 '스윗 달고나 치즈라떼' 선보여"
+      ],
+      "keywords": [
+        "이디야커피",
+        "스윗 딥 초콜릿",
+        "스윗 달고나 치즈라떼",
+        "초콜릿",
+        "치즈"
+      ],
+      "kw_cats": {
+        "이디야커피": "brand",
+        "스윗 딥 초콜릿": "food_cat",
+        "스윗 달고나 치즈라떼": "food_cat",
+        "초콜릿": "ingredient",
+        "치즈": "ingredient"
+      },
+      "date": "2026-11-30T00:47:24+00:00"
+    },
+    {
+      "id": "8ac28e0e58a1",
+      "title": "[리얼푸드] “가루쌀 빵 맛있어요”…‘가루쌀 제빵왕’ 3대장은?",
+      "url": "https://www.realfoods.co.kr/article/10953442",
+      "source": "리얼푸드",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "정부의 가루쌀 소비 활성화 정책의 일환으로 '가루쌀 제빵왕' 우수업체 3곳 선정",
+        "농식품부와 aT가 주관한 신메뉴 개발 사업을 통해 가루쌀 활용 제과·제빵 확산 도모"
+      ],
+      "keywords": [
+        "가루쌀",
+        "쟝블랑제리",
+        "그린하우스",
+        "티라이스"
+      ],
+      "kw_cats": {
+        "가루쌀": "ingredient",
+        "쟝블랑제리": "brand",
+        "그린하우스": "brand",
+        "티라이스": "brand"
+      },
+      "date": "2026-11-30T00:46:34+00:00"
+    },
+    {
+      "id": "49c81a2197f7",
+      "title": "CJ제일제당, 생분해성 소재 ‘PHA’ 현장서 알린다…성수동서 팝업스토어 운영",
+      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201762",
+      "source": "식품음료신문",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "CJ제일제당이 생분해성 소재 'PHA'의 인지도 제고를 위해 성수동에서 팝업스토어 'PHA PLANET' 운영",
+        "뷰티 브랜드 바닐라코와 협업하여 소비자 접점을 확대하고 지속가능한 소재의 가치를 전달"
+      ],
+      "keywords": [
+        "PHA",
+        "CJ제일제당",
+        "바닐라코",
+        "지속가능성"
+      ],
+      "kw_cats": {
+        "PHA": "ingredient",
+        "CJ제일제당": "brand",
+        "바닐라코": "brand",
+        "지속가능성": "trend"
+      },
+      "date": "2026-11-30T00:41:58+00:00"
+    },
+    {
+      "id": "892e95cf0470",
+      "title": "가금류 도축장 스마트 해썹 본격 가동…잔류염소·냉장온도 자동 관리",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36503",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "가금류 도축장 대상 스마트 해썹(HACCP) 시스템 본격 가동",
+        "도축장 내 잔류염소 및 냉장온도 자동 기록을 통한 식품 안전 관리 디지털화"
+      ],
+      "keywords": [
+        "가금류"
+      ],
+      "kw_cats": {
+        "가금류": "ingredient"
+      },
+      "date": "2026-11-30T00:40:00+00:00"
+    },
+    {
+      "id": "34e565bb3885",
+      "title": "한국식품안전관리인증원, 가금류 도축장 ‘스마트 해썹’ 본격 운영",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210186",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "가금류 도축장 식품안전관리에 디지털 기반 '스마트 해썹(HACCP)' 도입",
+        "주요 공정 데이터 자동 기록을 통해 현장 업무 효율화 및 축산물 안전 신뢰도 제고"
+      ],
+      "keywords": [
+        "가금류"
+      ],
+      "kw_cats": {
+        "가금류": "ingredient"
+      },
+      "date": "2026-11-30T00:37:44+00:00"
+    },
+    {
+      "id": "d087f7983695",
+      "title": "K-푸드 수출 장벽 ‘친환경 포장규제’ 대응…식품진흥원·KCL 기술 협력",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36502",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "글로벌 환경규제 대응을 위해 식품진흥원과 KCL이 친환경 포장 기술 협력 추진",
+        "포장재 사용량 절감 및 친환경 소재 검증을 통해 K-푸드 수출의 비관세 장벽 해소 지원"
+      ],
+      "keywords": [
+        "친환경 포장",
+        "한국식품산업클러스터진흥원",
+        "한국건설생활환경시험연구원"
+      ],
+      "kw_cats": {
+        "친환경 포장": "trend",
+        "한국식품산업클러스터진흥원": "brand",
+        "한국건설생활환경시험연구원": "brand"
+      },
+      "date": "2026-11-30T00:36:00+00:00"
+    },
+    {
+      "id": "e585a4656fea",
+      "title": "메가커피, 단종 메뉴 94종 부활 투표…내년 상반기 재출시",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210185",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "메가MGC커피, 브랜드 론칭 11주년 기념 단종 메뉴 94종 재출시 투표 진행",
+        "고객 참여형 프로모션 '최애는 내가 먹어, 살린다!'를 통한 브랜드 충성도 강화 및 메뉴 전략 수립"
+      ],
+      "keywords": [
+        "메가MGC커피",
+        "재출시"
+      ],
+      "kw_cats": {
+        "메가MGC커피": "brand",
+        "재출시": "trend"
+      },
+      "date": "2026-11-30T00:32:39+00:00"
+    },
+    {
+      "id": "2b99353ec604",
+      "title": "다회용기 세척업체도 위생 인증시대…식약처, 전국 20개소 시범인증",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36501",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "식약처, 다회용기 세척업체 위생관리 수준 평가를 위한 '다회용기 안심세척업소' 시범인증 실시",
+        "전국 20개소 시범인증을 통해 다회용기 세척·소독 과정의 신뢰도 제고 및 위생관리 우수 업체 확산 도모"
+      ],
+      "keywords": [
+        "다회용기",
+        "위생관리"
+      ],
+      "kw_cats": {
+        "다회용기": "trend",
+        "위생관리": "trend"
+      },
+      "date": "2026-11-30T00:29:36+00:00"
+    },
+    {
+      "id": "84869e99f5e1",
+      "title": "대상 청정원 호밍스, ‘초간편 시리즈’로 혁신제품상",
+      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201760",
+      "source": "식품음료신문",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "대상 청정원 호밍스 '초간편 시리즈', 한국식품냉동기술협의회 '혁신제품상' 수상",
+        "냉동식품 기술 혁신 및 품질 우수성, 소비자 가치 측면에서 높은 평가 획득"
+      ],
+      "keywords": [
+        "호밍스",
+        "간편식"
+      ],
+      "kw_cats": {
+        "호밍스": "brand",
+        "간편식": "food_cat"
+      },
+      "date": "2026-11-30T00:29:28+00:00"
+    },
+    {
+      "id": "4963e742cae4",
+      "title": "샘표 ‘김치앳홈’, 美 크로거 850개 매장 입점…K푸드 공략",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210184",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "채널·유통",
+      "is_cvs": false,
+      "summary": [
+        "샘표, 글로벌 DIY 김치 키트 '김치앳홈' 미국 크로거 850개 매장 입점",
+        "미국 대형 유통망 확대를 통해 K-푸드 현지화 및 글로벌 시장 공략 가속화"
+      ],
+      "keywords": [
+        "김치앳홈",
+        "샘표",
+        "크로거",
+        "K-푸드"
+      ],
+      "kw_cats": {
+        "김치앳홈": "food_cat",
+        "샘표": "brand",
+        "크로거": "brand",
+        "K-푸드": "trend"
+      },
+      "date": "2026-11-30T00:28:41+00:00"
+    },
+    {
+      "id": "01c494496ef8",
+      "title": "농진원 지원 가축 번식 기술, 독일 유로티어 혁신상 수상",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210183",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "농진원 지원 창업기업 '솔로몬', 독일 유로티어 2026 혁신상 은메달 수상",
+        "가축 번식 기술의 우수성을 국제적으로 인정받으며 기술 경쟁력 입증"
+      ],
+      "keywords": [
+        "솔로몬",
+        "농업기술진흥원"
+      ],
+      "kw_cats": {
+        "솔로몬": "brand",
+        "농업기술진흥원": "brand"
+      },
+      "date": "2026-11-30T00:23:53+00:00"
+    },
+    {
+      "id": "ef628bfea930",
+      "title": "샘표 ‘김치앳홈’, 美 대형 슈퍼마켓 체인 ‘크로거’ 입점",
+      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201759",
+      "source": "식품음료신문",
+      "lang": "ko",
+      "category": "채널·유통",
+      "is_cvs": false,
+      "summary": [
+        "샘표 ‘김치앳홈’ 2종, 미국 대형 슈퍼마켓 체인 ‘크로거’ 850개 매장 입점",
+        "온라인 중심에서 오프라인 대형 유통 채널로 판매망 확대"
+      ],
+      "keywords": [
+        "김치앳홈",
+        "샘표",
+        "크로거",
+        "DIY 김치 키트"
+      ],
+      "kw_cats": {
+        "김치앳홈": "food_cat",
+        "샘표": "brand",
+        "크로거": "brand",
+        "DIY 김치 키트": "trend"
+      },
+      "date": "2026-11-30T00:21:22+00:00"
+    },
+    {
+      "id": "ed1186fdc861",
+      "title": "대상 호밍스, 냉동 간편식 혁신 이끌다…‘혁신제품상’ 수상",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210182",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "대상 청정원 '호밍스', 한국식품냉동기술협의회 주관 '혁신제품상' 수상",
+        "냉동 간편식 분야에서 기술력과 제품 혁신성을 인정받음"
+      ],
+      "keywords": [
+        "호밍스",
+        "냉동 간편식",
+        "대상"
+      ],
+      "kw_cats": {
+        "호밍스": "brand",
+        "냉동 간편식": "food_cat",
+        "대상": "brand"
+      },
+      "date": "2026-11-30T00:18:39+00:00"
+    },
+    {
+      "id": "377cbbe57d82",
+      "title": "[업계단신] 롯데웰푸드, 락탈리스 모던 페이스트리 클래스 성료/샘표 ‘김치앳홈’, 美 대형 슈퍼마켓 체인 ‘크로거’ 입점/대상 청정원 호밍스, ‘초간편 시리즈’로 혁신제품상/매일유업, 6년 연속 ‘공정거래협약 이행평가’ 최우수 기업",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36499",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "롯데웰푸드, 락탈리스와 협업해 베이커리 업계 대상 페이스트리 클래스 개최",
+        "샘표 ‘김치앳홈’ 미국 크로거 입점 및 대상 호밍스 혁신제품상 수상 등 기업 성과 부각"
+      ],
+      "keywords": [
+        "롯데웰푸드",
+        "샘표",
+        "대상",
+        "매일유업",
+        "HMR"
+      ],
+      "kw_cats": {
+        "롯데웰푸드": "brand",
+        "샘표": "brand",
+        "대상": "brand",
+        "매일유업": "brand",
+        "HMR": "food_cat"
+      },
+      "date": "2026-11-30T00:14:00+00:00"
+    },
+    {
+      "id": "72ca97423ebd",
+      "title": "오뚜기, 초코·녹차 땅콩 스프레드 2종 출시…홈카페 공략",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210181",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "신제품·NPD",
+      "is_cvs": false,
+      "summary": [
+        "오뚜기, 땅콩 베이스에 초코와 녹차를 접목한 스프레드 2종 출시",
+        "홈카페 트렌드를 겨냥해 간식 및 간단한 식사 활용도 강조"
+      ],
+      "keywords": [
+        "스프레드",
+        "땅콩",
+        "초코",
+        "녹차",
+        "홈카페"
+      ],
+      "kw_cats": {
+        "스프레드": "food_cat",
+        "땅콩": "ingredient",
+        "초코": "ingredient",
+        "녹차": "ingredient",
+        "홈카페": "trend",
+        "오뚜기": "brand"
+      },
+      "date": "2026-11-30T00:13:39+00:00"
+    },
+    {
+      "id": "5ba4814b94ed",
+      "title": "BBQ, 인도 3호점 오픈…남인도 공략·내년 가맹사업 본격화",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210176",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "제너시스BBQ, 인도 하이데라바드에 현지 3호점 오픈",
+        "남인도 시장 공략 가속화 및 내년 가맹사업 본격화 추진"
+      ],
+      "keywords": [
+        "BBQ",
+        "치킨"
+      ],
+      "kw_cats": {
+        "BBQ": "brand",
+        "치킨": "food_cat"
+      },
+      "date": "2026-11-30T00:11:04+00:00"
+    },
+    {
+      "id": "f770296db060",
+      "title": "온라인 의료기기 불법광고 소비자에 알린다…과태료 최대 500만원",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210180",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "온라인 의료기기 불법 광고 방지를 위한 소비자 확인 제도 추진",
+        "불법 광고 자료 제출 거부 시 최대 500만원 과태료 부과"
+      ],
+      "keywords": [
+        "온라인",
+        "의료기기",
+        "소비자",
+        "과태료",
+        "최대"
+      ],
+      "kw_cats": {},
+      "date": "2026-11-30T00:10:07+00:00"
+    },
+    {
+      "id": "17fd4a0977ff",
+      "title": "벼 부산물 ‘왕겨’ 식품원료로 인정…주류·식초 제조에 활용 가능",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36497",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "식재료·원료",
+      "is_cvs": false,
+      "summary": [
+        "벼 부산물인 '왕겨'가 식품의 기준 및 규격 내 식품원료 목록에 공식 등재됨",
+        "전통 발효식품 제조 경험과 안전성을 바탕으로 주류 및 식초 제조용 발효 원료로 활용 가능"
+      ],
+      "keywords": [
+        "왕겨",
+        "발효 원료"
+      ],
+      "kw_cats": {
+        "왕겨": "ingredient",
+        "발효 원료": "ingredient"
+      },
+      "date": "2026-11-30T00:07:56+00:00"
+    },
+    {
+      "id": "bfb865ff30c5",
+      "title": "[11/30 오늘의 새상품] 오뚜기 ‘땅콩 스프레드’",
+      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201758",
+      "source": "식품음료신문",
+      "lang": "ko",
+      "category": "신제품·NPD",
+      "is_cvs": false,
+      "summary": [
+        "오뚜기, 땅콩 베이스에 초코와 녹차를 접목한 '땅콩 스프레드' 2종 출시",
+        "토스트, 팬케이크, 오트밀, 라떼 등 다양한 레시피에 활용 가능한 범용성 강조"
+      ],
+      "keywords": [
+        "땅콩 스프레드",
+        "오뚜기",
+        "땅콩",
+        "초코",
+        "녹차"
+      ],
+      "kw_cats": {
+        "땅콩 스프레드": "food_cat",
+        "오뚜기": "brand",
+        "땅콩": "ingredient",
+        "초코": "ingredient",
+        "녹차": "ingredient"
+      },
+      "date": "2026-11-30T00:06:56+00:00"
+    },
+    {
+      "id": "781d30257f91",
+      "title": "식약처, ‘다회용기 안심세척업소’ 시범인증…전국 20곳 선정",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210179",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "식약처, 다회용기 세척업체 위생관리 수준 향상을 위한 '다회용기 안심세척업소' 시범인증 실시",
+        "전국 7개 시·도 20개 업체를 선정하여 국민이 안심하고 다회용기를 사용할 수 있는 환경 조성"
+      ],
+      "keywords": [
+        "다회용기"
+      ],
+      "kw_cats": {
+        "다회용기": "trend"
+      },
+      "date": "2026-11-30T00:04:59+00:00"
+    },
+    {
+      "id": "b82eed984fcd",
+      "title": "배추김치, 항균 성분 ‘페닐젖산’ 최다…AI로 발효 특성 규명",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210175",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "식재료·원료",
+      "is_cvs": false,
+      "summary": [
+        "세계김치연구소, 김치 발효 과정에서 생성되는 항균 성분 '페닐젖산' 함량 규명",
+        "머신러닝 기술을 활용해 김치 종류별 발효 특성 및 성분 데이터 분석 모델 구축"
+      ],
+      "keywords": [
+        "페닐젖산",
+        "김치",
+        "발효"
+      ],
+      "kw_cats": {
+        "페닐젖산": "ingredient",
+        "김치": "food_cat",
+        "발효": "trend"
+      },
+      "date": "2026-11-29T23:58:32+00:00"
+    },
+    {
+      "id": "c7b9a9001f5b",
+      "title": "왕겨로 술·식초 만든다…식약처, 식품원료 사용 허용",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210178",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "식약처, 왕겨를 주류 및 식초 제조용 식품원료로 사용 허용",
+        "식품공전 등재를 통해 농산 부산물의 산업적 활용 범위 확대"
+      ],
+      "keywords": [
+        "왕겨",
+        "주류",
+        "식초"
+      ],
+      "kw_cats": {
+        "왕겨": "ingredient",
+        "주류": "food_cat",
+        "식초": "food_cat"
+      },
+      "date": "2026-11-29T23:57:37+00:00"
+    },
+    {
+      "id": "c617fcf07637",
+      "title": "미국서 BBQ 즐기던 인도인, 고국서 사업 파트너로…남인도 3호점 개설",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36496",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "제너시스BBQ, 인도 마스터 프랜차이즈 파트너와 협력해 하이데라바드 3호점 개설",
+        "미국 유학 시절 BBQ를 경험한 현지 파트너와의 협업을 통한 인도 시장 확장 전략"
+      ],
+      "keywords": [
+        "BBQ",
+        "K-치킨"
+      ],
+      "kw_cats": {
+        "BBQ": "brand",
+        "K-치킨": "food_cat"
+      },
+      "date": "2026-11-29T23:56:00+00:00"
+    },
+    {
+      "id": "47ce0d74af50",
+      "title": "소비자가 그린 미래의 햇반…맞춤형 영양·용기 혁신·따뜻한 집밥",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36495",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "CJ제일제당, 햇반 30주년 기념 '갓 지은 AI디어 공모전' 개최 및 수상작 선정",
+        "소비자가 제안한 맞춤형 영양, 휴대용 발열 기술 등 미래 햇반의 혁신 방향성 제시"
+      ],
+      "keywords": [
+        "햇반",
+        "CJ제일제당",
+        "즉석밥",
+        "맞춤형 영양"
+      ],
+      "kw_cats": {
+        "햇반": "brand",
+        "CJ제일제당": "brand",
+        "즉석밥": "food_cat",
+        "맞춤형 영양": "trend"
+      },
+      "date": "2026-11-29T23:53:00+00:00"
+    },
+    {
+      "id": "bb952b61d92c",
+      "title": "김치 항균 성분 ‘페닐젖산’, 배추김치에 가장 많아…AI로 함량 예측",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36494",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "식재료·원료",
+      "is_cvs": false,
+      "summary": [
+        "김치 발효 과정에서 생성되는 항균 성분 '페닐젖산' 함량이 김치 종류별로 상이함 확인",
+        "AI를 활용한 페닐젖산 함량 예측 모델 개발로 김치 기능성 제어 기술 고도화 기대"
+      ],
+      "keywords": [
+        "페닐젖산",
+        "김치"
+      ],
+      "kw_cats": {
+        "페닐젖산": "ingredient",
+        "김치": "food_cat"
+      },
+      "date": "2026-11-29T23:48:00+00:00"
+    },
+    {
+      "id": "d1a5fbfa6b50",
+      "title": "소비 양극화 시장 ‘BEST’로 공략하라",
+      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201719",
+      "source": "식품음료신문",
+      "lang": "ko",
+      "category": "소비자·시장",
+      "is_cvs": false,
+      "summary": [
+        "고물가 장기화로 인해 소비자들이 지출 우선순위를 정하는 '양극화된 소비' 패턴이 뚜렷해짐",
+        "식비는 절약하되, 가치소비(그릭요거트, 단백질 음료, 프리미엄 위스키 등)에는 아낌없이 투자하는 경향 확산"
+      ],
+      "keywords": [
+        "그릭요거트",
+        "단백질 음료",
+        "프리미엄 위스키",
+        "가치소비",
+        "양극화 소비"
+      ],
+      "kw_cats": {
+        "그릭요거트": "food_cat",
+        "단백질 음료": "food_cat",
+        "프리미엄 위스키": "food_cat",
+        "가치소비": "trend",
+        "양극화 소비": "trend"
+      },
+      "date": "2026-11-29T22:57:00+00:00"
+    },
+    {
+      "id": "ef16500c045a",
+      "title": "[닐슨IQ 인사이트 서밋 2026] 유통, 온·오프라인 경계 무너져…생존 해법은 ‘선명한 역할’ 각인",
+      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201718",
+      "source": "식품음료신문",
+      "lang": "ko",
+      "category": "채널·유통",
+      "is_cvs": false,
+      "summary": [
+        "온·오프라인 경계가 사라지는 '블러드 커머스(Blurred Commerce)' 시대 도래",
+        "유통사는 채널 구분을 넘어 소비자에게 각인될 수 있는 '선명한 역할' 구축이 필수적"
+      ],
+      "keywords": [
+        "블러드 커머스",
+        "닐슨IQ"
+      ],
+      "kw_cats": {
+        "블러드 커머스": "trend",
+        "닐슨IQ": "brand"
+      },
+      "date": "2026-11-29T22:55:00+00:00"
+    },
+    {
+      "id": "a395831c50bb",
+      "title": "자연산 치즈, 맹신해선 안돼 - 하상도의 식품 바로보기(456)",
+      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201702",
+      "source": "식품음료신문",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "미국 FDA의 비살균 원유 치즈 회수 조치로 본 식품 안전성 문제",
+        "자연주의 식문화 선호가 초래할 수 있는 미생물 오염 및 건강 위험 경고"
+      ],
+      "keywords": [
+        "비살균 원유 치즈",
+        "자연주의"
+      ],
+      "kw_cats": {
+        "비살균 원유 치즈": "food_cat",
+        "자연주의": "trend"
+      },
+      "date": "2026-11-29T22:41:00+00:00"
+    },
+    {
+      "id": "b99884e1507b",
+      "title": "AI시대에도 CEO리스크는 치명적 문제-C.S 칼럼(571)",
+      "url": "https://www.thinkfood.co.kr/news/articleView.html?idxno=201740",
+      "source": "식품음료신문",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "엔비디아 CEO 리스크 사례를 통해 기업 경영에서 CEO의 영향력과 리스크 관리의 중요성 강조",
+        "AI 기술 도입으로 경영 패러다임이 변화하는 가운데, 기업 윤리와 리더십의 중요성 재조명"
+      ],
+      "keywords": [
+        "엔비디아"
+      ],
+      "kw_cats": {
+        "엔비디아": "brand"
+      },
+      "date": "2026-11-29T22:35:00+00:00"
+    },
+    {
+      "id": "b8b84e915c83",
+      "title": "문경시, 오미자 혈당 관리 특허기술 확보…고부가가치 산업화 추진",
+      "url": "https://www.foodnuri.go.kr/portal/bbs/B0000277/view.do?nttId=235162&menuNo=300049&pageIndex=1",
+      "source": "농식품정보누리",
+      "lang": "ko",
+      "category": "식재료·원료",
+      "is_cvs": false,
+      "summary": [
+        "문경시, 한국식품연구원과 오미자 혈당 관리 특허기술 이전 계약 체결",
+        "2039년까지 독점 사업화 권한 확보를 통한 오미자 고부가가치 산업화 추진"
+      ],
+      "keywords": [
+        "오미자",
+        "혈당 관리",
+        "문경시"
+      ],
+      "kw_cats": {
+        "오미자": "ingredient",
+        "혈당 관리": "trend",
+        "문경시": "brand"
+      },
+      "date": "2026-11-29T15:00:00+00:00"
+    },
+    {
+      "id": "44418eea3350",
+      "title": "[베트남] 식품안전법 개정안, 2027년 5월 국회 심의 예정",
+      "url": "https://www.kati.net/board/exportNewsView.do?board_seq=106943&menu_dept2=35&menu_dept3=71&dateSearch=year&srchFr=\r\n\t\t\t\t\t\t&srchTo=&srchTp=&srchWord=&page=1&srchGubun=",
+      "source": "KATI 수출정보",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": "",
+      "keywords": [
+        "베트남",
+        "식품안전법",
+        "개정안",
+        "국회",
+        "심의"
+      ],
+      "kw_cats": {},
+      "date": "2026-11-29T15:00:00+00:00"
+    },
+    {
+      "id": "21f4e159ea8a",
+      "title": "BGF리테일, 제 6회 ‘아동 안전 그림 공모전’ 시상식 개최",
+      "url": "https://www.bgfretail.com/press/view/?id=2120",
+      "source": "CU 보도자료",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "BGF리테일이 아동 안전 문화 확산을 위한 '제6회 아동 안전 그림 공모전' 시상식 개최",
+        "기업의 사회적 책임(CSR) 활동을 통한 브랜드 이미지 제고 및 ESG 경영 강화"
+      ],
+      "keywords": [
+        "BGF리테일",
+        "CU"
+      ],
+      "kw_cats": {
+        "BGF리테일": "brand",
+        "CU": "brand"
+      },
+      "date": "2026-11-29T15:00:00+00:00"
+    },
+    {
+      "id": "af3ff0139c97",
+      "title": "중기부 상생 포상 2관왕! BGF리테일, 상생경영 성과 인정받았다",
+      "url": "https://www.bgfretail.com/press/view/?id=2119",
+      "source": "CU 보도자료",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "BGF리테일, 중소벤처기업부 주관 상생 포상 2관왕 달성",
+        "가맹점주와의 상생 경영 및 동반 성장 성과 공식 인정"
+      ],
+      "keywords": [
+        "BGF리테일",
+        "CU"
+      ],
+      "kw_cats": {
+        "BGF리테일": "brand",
+        "CU": "brand"
+      },
+      "date": "2026-11-29T15:00:00+00:00"
+    },
+    {
+      "id": "3ce97a53ed8e",
+      "title": "세계 농업 지원 9577억달러 역대 최대…절반 가까이 시장 왜곡적",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36492",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "세계 농업 지원 규모가 9,577억 달러로 역대 최대치를 기록함",
+        "전체 지원의 절반 가까이가 시장 왜곡적이며, 장기적 회복력을 위한 연구·혁신 투자로의 전환이 필요함"
+      ],
+      "keywords": [
+        "농업 정책"
+      ],
+      "kw_cats": {
+        "농업 정책": "trend"
+      },
+      "date": "2026-11-29T12:14:08+00:00"
+    },
+    {
+      "id": "24032cabad4e",
+      "title": "세계 농산물 수급 대체로 안정…쌀·설탕·유지류는 공급 불안 경고등",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36491",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "2026/27년 세계 농산물 수급은 전반적으로 안정적이나 쌀, 설탕, 유지류는 공급 불안 예상",
+        "기상 악화, 물류 차질, 정책적 불확실성이 세계 농산물 시장의 주요 위협 요인으로 작용"
+      ],
+      "keywords": [
+        "쌀",
+        "설탕",
+        "유지류"
+      ],
+      "kw_cats": {
+        "쌀": "ingredient",
+        "설탕": "ingredient",
+        "유지류": "ingredient"
+      },
+      "date": "2026-11-29T11:50:00+00:00"
+    },
+    {
+      "id": "d2790334eee3",
+      "title": "BBQ, 취업·창업 준비 청년들의 새로운 도전 응원…‘청년미래콘서트’ 후원",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36490",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "제너시스BBQ 그룹, 청년 취업·창업 지원을 위한 '청년미래콘서트' 후원",
+        "행사 참여 청년 대상 황금올리브치킨 기프티콘 120매 지원 등 사회공헌 활동 전개"
+      ],
+      "keywords": [
+        "BBQ"
+      ],
+      "kw_cats": {
+        "BBQ": "brand"
+      },
+      "date": "2026-11-29T11:30:45+00:00"
+    },
+    {
+      "id": "470f8c5e6795",
+      "title": "[부고] 심석태 인터넷신문윤리위원회 위원장 모친상",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36489",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "인터넷신문윤리위원회 심석태 위원장 모친상 부고",
+        "경북대학교병원 장례식장 발인 12월 1일"
+      ],
+      "keywords": [
+        "심석태",
+        "인터넷신문윤",
+        "리위원회",
+        "위원장",
+        "모친상"
+      ],
+      "kw_cats": {},
+      "date": "2026-11-29T11:23:35+00:00"
+    },
+    {
+      "id": "8c5d83d2e7de",
+      "title": "CJ제일제당, 생분해성 바이오 소재 ‘PHA’ 적용 확대…100% PHA 화장품 용기 첫 공개",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36488",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "CJ제일제당, 생분해성 바이오 소재 'PHA' 적용 범위 확대",
+        "바닐라코와 협업해 100% PHA 화장품 용기 최초 공개 및 팝업스토어 운영"
+      ],
+      "keywords": [
+        "CJ제일제당",
+        "PHA",
+        "바닐라코",
+        "친환경"
+      ],
+      "kw_cats": {
+        "CJ제일제당": "brand",
+        "PHA": "ingredient",
+        "바닐라코": "brand",
+        "친환경": "trend"
+      },
+      "date": "2026-11-29T11:10:00+00:00"
+    },
+    {
+      "id": "f8d6055b4702",
+      "title": "롯데百, 홋카이도산 원유 아이스크림",
+      "url": "https://cooknchefnews.com/news/view/1065586194016315",
+      "source": "쿡앤셰프",
+      "lang": "ko",
+      "category": "신제품·NPD",
+      "is_cvs": false,
+      "summary": [
+        "홋카이도산 원유를 사용한 프리미엄 소프트 아이스크림 브랜드 '소프트 서울' 롯데백화점 본점 론칭",
+        "브랜드 슬로건 'Find Your Flavor'를 통해 소비자 취향 맞춤형 경험 제공"
+      ],
+      "keywords": [
+        "소프트 아이스크림",
+        "홋카이도산 원유",
+        "소프트 서울"
+      ],
+      "kw_cats": {
+        "소프트 아이스크림": "food_cat",
+        "홋카이도산 원유": "ingredient",
+        "소프트 서울": "brand"
+      },
+      "date": "2026-11-29T10:45:55+00:00"
+    },
+    {
+      "id": "b6e64f72239c",
+      "title": "동물복지진흥원 설립 논의 본격화…보호에서 복지로",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210173",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "동물보호 중심에서 동물복지 중심으로 정책 패러다임 전환 논의",
+        "동물복지진흥원 설립을 통해 분산된 업무 체계화 및 전문성 강화 추진"
+      ],
+      "keywords": [
+        "동물복지"
+      ],
+      "kw_cats": {
+        "동물복지": "trend"
+      },
+      "date": "2026-11-29T08:14:00+00:00"
+    },
+    {
+      "id": "07f641de4b10",
+      "title": "농협, ‘2026 K-라이스페스타’ 개최…우리쌀·우리술 세계시장 공략",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210172",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "농협, 국산 쌀 가공식품 및 전통주 소비 촉진과 해외 시장 진출 지원",
+        "우수 제품 발굴부터 바이어 상담, 온·오프라인 판매 연계를 통한 쌀 수요 창출"
+      ],
+      "keywords": [
+        "쌀 가공식품",
+        "전통주",
+        "농협"
+      ],
+      "kw_cats": {
+        "쌀 가공식품": "food_cat",
+        "전통주": "food_cat",
+        "농협": "brand"
+      },
+      "date": "2026-11-29T07:51:36+00:00"
+    },
+    {
+      "id": "1659fa65a884",
+      "title": "유럽산 돼지고기, 국내 업계·소비자에게 새로운 매력 선보여",
+      "url": "http://www.foodbank.co.kr/news/articleView.html?idxno=68866",
+      "source": "식품외식경제",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "프랑스 및 포르투갈산 돼지고기의 국내 시장 인지도 제고 및 활용성 홍보",
+        "수입·유통업체 및 셰프 대상 테이스팅 이벤트를 통한 국내 시장 진출 가능성 타진"
+      ],
+      "keywords": [
+        "유럽산 돼지고기"
+      ],
+      "kw_cats": {
+        "유럽산 돼지고기": "ingredient"
+      },
+      "date": "2026-11-29T06:02:00+00:00"
+    },
+    {
+      "id": "ab6a66b39d5d",
+      "title": "세븐일레븐, 연말 홈파티 수요 공략…고급 샴페인 기획전 - 신아일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GSU5PcEUxT1hGRVgxVUl4MHRnVXdNQVVWMnl4U2ZjRlhhb3JnTVAzbC1QMmNYc2VwZFloOWhMX3ZkTThwYnhocS1tNjJiTmkySjFfNHBITnB6M3FtTUlkUXRuWUx2UEdoQmhTYi10T1U?oc=5",
+      "source": "세븐일레븐 소식",
+      "lang": "ko",
+      "category": "채널·유통",
+      "is_cvs": true,
+      "summary": [
+        "세븐일레븐이 연말 홈파티 수요를 겨냥해 고급 샴페인 기획전을 진행함",
+        "편의점 채널을 통한 프리미엄 주류 라인업 강화 및 연말 시즌 마케팅 전략"
+      ],
+      "keywords": [
+        "샴페인",
+        "홈술",
+        "세븐일레븐"
+      ],
+      "kw_cats": {
+        "샴페인": "food_cat",
+        "홈술": "trend",
+        "세븐일레븐": "brand"
+      },
+      "date": "2026-11-29T05:06:46+00:00"
+    },
+    {
+      "id": "c77415e90008",
+      "title": "CJ제일제당, PHA 사업화 속도전...화장품부터 스포츠 시설까지 적용처 확대",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210171",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "CJ제일제당이 생분해성 바이오 소재인 PHA 사업 영역을 일상 소비재에서 스포츠 시설 소재까지 확장",
+        "생분해 소재 전문 브랜드 론칭 이후 적용처를 다각화하며 사업화 속도전 가속화"
+      ],
+      "keywords": [
+        "CJ제일제당",
+        "PHA"
+      ],
+      "kw_cats": {
+        "CJ제일제당": "brand",
+        "PHA": "ingredient"
+      },
+      "date": "2026-11-29T03:50:29+00:00"
+    },
     {
       "id": "f50b5761ab57",
       "title": "제주 둠비는 끓인 콩물에 바닷물을 넣어 굳혔다",
@@ -3221,6 +5069,28 @@
       "date": "2026-11-27T00:08:28+00:00"
     },
     {
+      "id": "344abf04dcc6",
+      "title": "횡성군, 제9회 강원외식인 한마음 전진대회 '개최'…도내 200여명 참석",
+      "url": "http://www.kfoodtimes.com/news/articleView.html?idxno=31174",
+      "source": "한국외식신문",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "횡성군, 제9회 강원외식인 한마음 전진대회 개최",
+        "고물가·고금리 등 외식업계 위기 극복 및 먹거리 경쟁력 강화 결의"
+      ],
+      "keywords": [
+        "횡성군",
+        "외식업"
+      ],
+      "kw_cats": {
+        "횡성군": "brand",
+        "외식업": "trend"
+      },
+      "date": "2026-11-27T00:07:26+00:00"
+    },
+    {
       "id": "b82f36819e9b",
       "title": "BBQ, 전국 17개 시도에 따뜻한 온정… 올해 치킨 2만2,000 마리 기부",
       "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36454",
@@ -4817,6 +6687,28 @@
         "중국 시장": "trend"
       },
       "date": "2026-11-26T04:48:41+00:00"
+    },
+    {
+      "id": "380db9be4a6f",
+      "title": "외식업중앙회 영동군지부, 군민장학금 200만 원 기탁",
+      "url": "http://www.kfoodtimes.com/news/articleView.html?idxno=31172",
+      "source": "한국외식신문",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "한국외식업중앙회 영동군지부, 지역인재 육성을 위해 군민장학금 200만 원 기탁",
+        "2026년 영동포도축제 참가 외식업소들의 자발적인 모금을 통해 재원 마련"
+      ],
+      "keywords": [
+        "한국외식업중앙회",
+        "영동포도축제"
+      ],
+      "kw_cats": {
+        "한국외식업중앙회": "brand",
+        "영동포도축제": "trend"
+      },
+      "date": "2026-11-26T04:47:19+00:00"
     },
     {
       "id": "422a17071976",
