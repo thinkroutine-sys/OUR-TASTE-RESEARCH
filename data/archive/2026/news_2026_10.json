@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T12:13:27.409696+00:00",
-  "total": 3143,
+  "updated": "2026-12-05T04:21:56.651755+00:00",
+  "total": 3144,
   "articles": [
     {
       "id": "4ffea7bb6002",
@@ -8742,20 +8742,20 @@
       "category": "신제품·NPD",
       "is_cvs": true,
       "summary": [
-        "풀무원, 세븐일레븐 등 주요 식품·유통 기업의 신제품 출시 및 할인 행사 소식",
-        "돈가스, 푸딩 등 신메뉴 출시와 가전·생활용품 프로모션을 통한 소비자 접점 확대"
+        "풀무원, 세븐일레븐 등 주요 기업들의 신제품 출시 및 할인 행사 소식",
+        "돈가스, 푸딩 등 식품 신제품과 가전·생활용품 프로모션 병행"
       ],
       "keywords": [
-        "돈가스",
-        "푸딩",
         "풀무원",
-        "세븐일레븐"
+        "세븐일레븐",
+        "돈가스",
+        "푸딩"
       ],
       "kw_cats": {
-        "돈가스": "food_cat",
-        "푸딩": "food_cat",
         "풀무원": "brand",
-        "세븐일레븐": "brand"
+        "세븐일레븐": "brand",
+        "돈가스": "food_cat",
+        "푸딩": "food_cat"
       },
       "date": "2026-10-28T07:00:00+00:00"
     },
@@ -8769,7 +8769,7 @@
       "is_cvs": true,
       "summary": [
         "그릭요거트 브랜드 '요즘(YOZM)'이 세븐일레븐과 협업하여 베이커리 신제품 2종 출시",
-        "그릭요거트의 대중화와 편의점 디저트 시장 공략을 위한 제품 라인업 확대"
+        "그릭요거트의 대중화와 편의점 디저트 시장 공략을 위한 제품 라인업 확장"
       ],
       "keywords": [
         "그릭요거트",
@@ -19309,7 +19309,7 @@
       "is_cvs": true,
       "summary": [
         "삼립이 유명 수제버거 브랜드 '제스티살룬'과 협업하여 편의점 전용 버거 4종 출시",
-        "전국 편의점 유통망을 통해 소비자 접근성 강화"
+        "전국 편의점 채널을 통해 소비자 접근성 강화 및 간편식 라인업 확대"
       ],
       "keywords": [
         "삼립",
@@ -25345,6 +25345,32 @@
       "date": "2026-10-21T07:00:41+00:00"
     },
     {
+      "id": "e70ad711f838",
+      "title": "세븐일레븐, 외국인 치킨 매출 63% 증가…닭날개 신제품 출시 - 한국아이닷컴",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtX2NtRjBlMjZPREFycC1FVFc1dkNQRl9ocDBvSTZYZmNQNC13Mlh2b3N2MXNkY0FUOVQ4c09qLXRFY2Rtc25YNXNITmZPNHl6RWllSzk3WDROVGZVTlpZOU5QakJEVTVfQnVz0gFvQVVfeXFMUEs5ZUtkcHNFbzJxLUVnOHFoNld6N0tyeDNPRVF0RkFaVktvUEhxSktKa05DTWN4clU1WVdfYXJNUGU1amtCcGlUTVJBSkFJNTFMek9ZQVUxd25zYTBsRWQ0T1daUGNrbzB6TUVvWGtB?oc=5",
+      "source": "세븐일레븐 소식",
+      "lang": "ko",
+      "category": "신제품·NPD",
+      "is_cvs": true,
+      "summary": [
+        "세븐일레븐 외국인 관광객 대상 치킨 매출 63% 급증",
+        "수요 증가에 대응하여 닭날개 신제품 출시"
+      ],
+      "keywords": [
+        "치킨",
+        "닭날개",
+        "세븐일레븐",
+        "외국인 관광객"
+      ],
+      "kw_cats": {
+        "치킨": "food_cat",
+        "닭날개": "food_cat",
+        "세븐일레븐": "brand",
+        "외국인 관광객": "trend"
+      },
+      "date": "2026-10-21T07:00:00+00:00"
+    },
+    {
       "id": "12017d7be400",
       "title": "[윤신혜의 우상향 숫자경영] (14) 5cm",
       "url": "https://cooknchefnews.com/news/view/1065596110536053",
@@ -28783,11 +28809,13 @@
       ],
       "keywords": [
         "치킨",
-        "세븐일레븐"
+        "세븐일레븐",
+        "외국인 관광객"
       ],
       "kw_cats": {
         "치킨": "food_cat",
-        "세븐일레븐": "brand"
+        "세븐일레븐": "brand",
+        "외국인 관광객": "trend"
       },
       "date": "2026-10-20T07:00:00+00:00"
     },
