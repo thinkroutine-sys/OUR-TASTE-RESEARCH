@@ -1,7 +1,399 @@
 {
-  "updated": "2026-12-05T04:21:56.218401+00:00",
-  "total": 544,
+  "updated": "2026-12-06T03:55:53.885842+00:00",
+  "total": 561,
   "articles": [
+    {
+      "id": "a4a323b4b596",
+      "title": "[리얼푸드] 커피 없는 커피 맛…일본, 대체 커피 개발 확대",
+      "url": "https://www.realfoods.co.kr/article/10960352",
+      "source": "리얼푸드",
+      "lang": "ko",
+      "category": "신제품·NPD",
+      "is_cvs": false,
+      "summary": [
+        "일본 음료업계, 커피 원두를 사용하지 않는 '대체 커피' 개발 및 출시 확대",
+        "코카콜라 '조지아' 브랜드의 '카페 워터 블랙' 등 옥수수 식이섬유 활용한 커피 맛 구현"
+      ],
+      "keywords": [
+        "대체 커피",
+        "조지아",
+        "옥수수 식이섬유"
+      ],
+      "kw_cats": {
+        "대체 커피": "food_cat",
+        "조지아": "brand",
+        "옥수수 식이섬유": "ingredient"
+      },
+      "date": "2026-12-06T03:04:14+00:00"
+    },
+    {
+      "id": "93c04591dd19",
+      "title": "[리얼푸드] 일본에서 유행하는 ‘모치리’ 디저트",
+      "url": "https://www.realfoods.co.kr/article/10960351",
+      "source": "리얼푸드",
+      "lang": "ko",
+      "category": "소비자·시장",
+      "is_cvs": false,
+      "summary": [
+        "일본 식문화의 핵심인 '모치모치(쫀득한 식감)' 선호 현상 분석",
+        "전통 식품을 넘어 빵, 서양식 디저트 등 다양한 카테고리로 '모치리' 식감 트렌드 확산"
+      ],
+      "keywords": [
+        "모치리",
+        "디저트"
+      ],
+      "kw_cats": {
+        "모치리": "trend",
+        "디저트": "food_cat"
+      },
+      "date": "2026-12-06T03:04:05+00:00"
+    },
+    {
+      "id": "20246ffb54a4",
+      "title": "호주·뉴질랜드, 온라인 포장식품 구매 전 표시 안내 마련",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=417279",
+      "source": "비건뉴스",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "호주·뉴질랜드 식품 당국, 온라인 포장식품 구매 전 정보 제공 안내서 마련",
+        "소비자 알 권리 보장을 위한 온라인 식품 표시 가이드라인 수립"
+      ],
+      "keywords": [
+        "포장식품"
+      ],
+      "kw_cats": {
+        "포장식품": "food_cat"
+      },
+      "date": "2026-12-06T03:00:22+00:00"
+    },
+    {
+      "id": "5404d696ae4d",
+      "title": "오이타 간식 야세우마, 납작한 밀반죽에 콩가루",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=417268",
+      "source": "비건뉴스",
+      "lang": "ko",
+      "category": "소비자·시장",
+      "is_cvs": false,
+      "summary": [
+        "일본 오이타현의 향토 간식 '야세우마' 소개",
+        "밀가루 반죽과 콩가루를 활용한 전통적인 조리법 및 레시피 정보"
+      ],
+      "keywords": [
+        "야세우마",
+        "콩가루"
+      ],
+      "kw_cats": {
+        "야세우마": "food_cat",
+        "콩가루": "ingredient"
+      },
+      "date": "2026-12-06T02:37:43+00:00"
+    },
+    {
+      "id": "e408210be0ca",
+      "title": "[리얼푸드] 미국 매체가 보도하는 ‘K-베이커리’, 성공 비결은?",
+      "url": "https://www.realfoods.co.kr/article/10960335",
+      "source": "리얼푸드",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "파리바게뜨와 뚜레쥬르 등 K-베이커리가 미국 시장에서 현지화 전략을 통해 빠르게 성장 중",
+        "다양한 제품 구성과 카페형 매장, 한국적 식재료를 활용한 메뉴 개발이 성공 요인으로 분석됨"
+      ],
+      "keywords": [
+        "파리바게뜨",
+        "뚜레쥬르",
+        "샤인머스캣",
+        "고추장",
+        "김치"
+      ],
+      "kw_cats": {
+        "파리바게뜨": "brand",
+        "뚜레쥬르": "brand",
+        "샤인머스캣": "ingredient",
+        "고추장": "ingredient",
+        "김치": "ingredient"
+      },
+      "date": "2026-12-06T02:21:17+00:00"
+    },
+    {
+      "id": "a61c7747c8b8",
+      "title": "사람 없을 땐 대기, 온도 따라 냉각…자판기 절전 원리",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=417256",
+      "source": "비건뉴스",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "냉장 음료 자판기에 움직임 감지 및 온도 제어 기술을 적용한 절전 원리",
+        "에너지 효율을 높이기 위한 상업용 냉장·냉동기기 운영 전략"
+      ],
+      "keywords": [
+        "자판기"
+      ],
+      "kw_cats": {
+        "자판기": "food_cat"
+      },
+      "date": "2026-12-06T02:14:42+00:00"
+    },
+    {
+      "id": "1a0c808553b1",
+      "title": "농촌진흥청, 2027년 연구개발사업 신규 과제 공모 및 사업 설명회 개최",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36613",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "농촌진흥청, 2027년 농업과학기술 연구개발사업 신규 과제 공모 추진",
+        "AI 대전환 및 기후 위기 대응을 위한 농업 기술 혁신 및 연구 지원 강화"
+      ],
+      "keywords": [
+        "농촌진흥청",
+        "AI"
+      ],
+      "kw_cats": {
+        "농촌진흥청": "brand",
+        "AI": "trend"
+      },
+      "date": "2026-12-06T02:00:00+00:00"
+    },
+    {
+      "id": "73fed2df97b4",
+      "title": "[리얼푸드] “연차 때 떠나는 미식 여행”…현대그린푸드, 여행지 간편식 기획전",
+      "url": "https://www.realfoods.co.kr/article/10960322",
+      "source": "리얼푸드",
+      "lang": "ko",
+      "category": "채널·유통",
+      "is_cvs": false,
+      "summary": [
+        "현대그린푸드, 공식 온라인몰 그리팅몰에서 '맞춤 미식여행' 간편식 기획전 진행",
+        "한식, 중식, 베트남, 멕시코 등 세계 각국 요리 간편식 43종 할인 판매"
+      ],
+      "keywords": [
+        "간편식",
+        "현대그린푸드",
+        "미식여행"
+      ],
+      "kw_cats": {
+        "간편식": "food_cat",
+        "현대그린푸드": "brand",
+        "미식여행": "trend"
+      },
+      "date": "2026-12-06T01:59:07+00:00"
+    },
+    {
+      "id": "cf2fac0e8eda",
+      "title": "[리얼푸드] “구독해서 먹어요” 인도네시아 점심 도시락 시장",
+      "url": "https://www.realfoods.co.kr/article/10960316",
+      "source": "리얼푸드",
+      "lang": "ko",
+      "category": "소비자·시장",
+      "is_cvs": false,
+      "summary": [
+        "인도네시아 점심 도시락 시장이 개인 맞춤형 식단 구독과 기업 식대 관리 서비스로 다변화",
+        "온라인 음식 배달 서비스의 일상화에 따라 정기 구독 형태의 식사 서비스 수요 증가"
+      ],
+      "keywords": [
+        "도시락",
+        "식단 구독",
+        "건강식"
+      ],
+      "kw_cats": {
+        "도시락": "food_cat",
+        "식단 구독": "trend",
+        "건강식": "trend"
+      },
+      "date": "2026-12-06T01:49:00+00:00"
+    },
+    {
+      "id": "71e88feeedc9",
+      "title": "[리얼푸드] 저당·고단백 찾아요…베트남 식물성 음료 시장",
+      "url": "https://www.realfoods.co.kr/article/10960314",
+      "source": "리얼푸드",
+      "lang": "ko",
+      "category": "소비자·시장",
+      "is_cvs": false,
+      "summary": [
+        "베트남 식물성 음료 시장이 두유 중심에서 귀리, 견과류 등으로 다변화",
+        "저당·무가당 및 고단백 제품 선호와 외식업계의 식물성 음료 활용 증가"
+      ],
+      "keywords": [
+        "식물성 음료",
+        "귀리",
+        "아몬드",
+        "저당",
+        "고단백"
+      ],
+      "kw_cats": {
+        "식물성 음료": "food_cat",
+        "귀리": "ingredient",
+        "아몬드": "ingredient",
+        "저당": "trend",
+        "고단백": "trend"
+      },
+      "date": "2026-12-06T01:48:47+00:00"
+    },
+    {
+      "id": "70cea5010542",
+      "title": "[리얼푸드] 마라탕도 조미료로? …복합 조미료 사는 중국 소비자",
+      "url": "https://www.realfoods.co.kr/article/10960312",
+      "source": "리얼푸드",
+      "lang": "ko",
+      "category": "소비자·시장",
+      "is_cvs": false,
+      "summary": [
+        "중국 조미료 시장이 범용 소스에서 요리별 전용 복합 조미료 중심으로 세분화",
+        "1인 가구 증가에 따른 소포장 제품 선호 및 젊은 층의 다양한 글로벌 메뉴 수요 확대"
+      ],
+      "keywords": [
+        "복합 조미료",
+        "1인 가구",
+        "마라탕"
+      ],
+      "kw_cats": {
+        "복합 조미료": "ingredient",
+        "1인 가구": "trend",
+        "마라탕": "food_cat"
+      },
+      "date": "2026-12-06T01:48:42+00:00"
+    },
+    {
+      "id": "2e37103da055",
+      "title": "[리얼푸드] 커피 없는 커피 맛…일본, 대체 커피 개발 확대",
+      "url": "https://www.realfoods.co.kr/article/10960311",
+      "source": "리얼푸드",
+      "lang": "ko",
+      "category": "신제품·NPD",
+      "is_cvs": false,
+      "summary": [
+        "일본 음료업계, 커피 원두를 사용하지 않는 '대체 커피' 개발 및 출시 확대",
+        "코카콜라 '조지아' 브랜드의 '카페 워터 블랙' 등 옥수수 식이섬유 활용한 커피 맛 구현"
+      ],
+      "keywords": [
+        "대체 커피",
+        "조지아",
+        "옥수수 식이섬유"
+      ],
+      "kw_cats": {
+        "대체 커피": "food_cat",
+        "조지아": "brand",
+        "옥수수 식이섬유": "ingredient"
+      },
+      "date": "2026-12-06T01:48:24+00:00"
+    },
+    {
+      "id": "413eda023a3a",
+      "title": "세븐일레븐, 일본 디저트 직소싱 확대…저지우유푸딩 280만개 판매 - SR타임스",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByR1kzeEZaY21JVGZTRW14V1lXYWRSSjFqMms5OVBsWVJZeGpUTnh5cG1mLWNwZUFyMHBBdzhQaGtkcFpfVFlRN1lBUXpaeXZ1Q0xlUF9BTGtvZFhTWFpHUV9FSElUV1HSAWtBVV95cUxQc3JiTjJ3TlVKTkhnblBJX2hkTlE4cU94Z19ZbnUwOEFWZHdLNXMwbm1tOHBXRTJ1a3E5UDN1bHgyWXhFZF9LU2FWZ2UzZ2xfT0doaW1mck84ZFNodHF0bGo2MF9zWmltSjQ4SQ?oc=5",
+      "source": "세븐일레븐 소식",
+      "lang": "ko",
+      "category": "채널·유통",
+      "is_cvs": true,
+      "summary": [
+        "세븐일레븐이 일본 디저트 직소싱을 확대하며 상품 경쟁력 강화",
+        "저지우유푸딩이 280만 개 판매되는 등 해외 직소싱 디저트의 높은 소비자 호응 확인"
+      ],
+      "keywords": [
+        "저지우유푸딩",
+        "세븐일레븐",
+        "디저트"
+      ],
+      "kw_cats": {
+        "저지우유푸딩": "food_cat",
+        "세븐일레븐": "brand",
+        "디저트": "food_cat"
+      },
+      "date": "2026-12-06T00:30:00+00:00"
+    },
+    {
+      "id": "c0bcf123d132",
+      "title": "[리얼푸드] G마켓, 중소셀러 지원 온라인박람회 시상 “18년간 누적거래액 1조원 돌파”",
+      "url": "https://www.realfoods.co.kr/article/10960224",
+      "source": "리얼푸드",
+      "lang": "ko",
+      "category": "채널·유통",
+      "is_cvs": false,
+      "summary": [
+        "G마켓의 중소셀러 상생 프로그램 '상생페스티벌' 누적 거래액 1조 3,000억원 돌파",
+        "18년간 중소기업 및 농축수산물 생산자의 온라인 판로 개척 및 판매 활성화 지원"
+      ],
+      "keywords": [
+        "G마켓"
+      ],
+      "kw_cats": {
+        "G마켓": "brand"
+      },
+      "date": "2026-12-05T23:33:43+00:00"
+    },
+    {
+      "id": "2ea15c297894",
+      "title": "국내산 쌀 떡볶이부터 밀 디저트까지...지역 농산물의 맛있는 변신",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210396",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "지역 농산물을 활용한 축제 및 디저트 상품 개발로 농촌 경제 활성화 도모",
+        "익산시의 '함라 떡볶이 마을축제' 등 지역 특산물을 활용한 로컬 푸드 마케팅 확산"
+      ],
+      "keywords": [
+        "떡볶이",
+        "지역 농산물",
+        "로컬 푸드"
+      ],
+      "kw_cats": {
+        "떡볶이": "food_cat",
+        "지역 농산물": "ingredient",
+        "로컬 푸드": "trend"
+      },
+      "date": "2026-12-05T12:27:32+00:00"
+    },
+    {
+      "id": "8ee59c145324",
+      "title": "[우마이 일본] 붕어빵에도 ‘자연산’과 ‘양식’이 있다",
+      "url": "https://cooknchefnews.com/news/view/1065585311491974",
+      "source": "쿡앤셰프",
+      "lang": "ko",
+      "category": "소비자·시장",
+      "is_cvs": false,
+      "summary": [
+        "한국의 붕어빵과 일본의 타이야끼(도미빵) 소비 문화 및 방식 비교",
+        "길거리 간식에서 전문점 형태의 프리미엄 간식으로 변화하는 식문화 트렌드"
+      ],
+      "keywords": [
+        "붕어빵",
+        "타이야끼"
+      ],
+      "kw_cats": {
+        "붕어빵": "food_cat",
+        "타이야끼": "food_cat"
+      },
+      "date": "2026-12-05T06:01:36+00:00"
+    },
+    {
+      "id": "cacfc1c5149e",
+      "title": "‘직업 헌터’가 커피에 정착한 이유",
+      "url": "https://cooknchefnews.com/news/view/1065570928727303",
+      "source": "쿡앤셰프",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "다양한 직업을 거친 엄하영 대표가 커피 로스터리 카페를 창업하며 커피 산업에 정착함",
+        "개인의 커리어 전환과 브랜드 창업 스토리를 다룬 인터뷰 기사"
+      ],
+      "keywords": [
+        "남우커피"
+      ],
+      "kw_cats": {
+        "남우커피": "brand"
+      },
+      "date": "2026-12-05T06:00:09+00:00"
+    },
     {
       "id": "81801ebb8d29",
       "title": "서울시 학교급식 레시피 1권, 소스·발효액 두 편",
