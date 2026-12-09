@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T09:07:53.342432+00:00",
-  "total": 3144,
+  "updated": "2026-12-09T08:42:12.956354+00:00",
+  "total": 3145,
   "articles": [
     {
       "id": "4ffea7bb6002",
@@ -8784,6 +8784,32 @@
         "베이커리": "food_cat",
         "요즘": "brand",
         "세븐일레븐": "brand"
+      },
+      "date": "2026-10-28T07:00:00+00:00"
+    },
+    {
+      "id": "b740c4d3ff7b",
+      "title": "[업계는 지금]밥 한 끼 가격도 부담…외식 물가 오르자 편의점·도시락 전문점 판매 '쑥' - 푸드투데이",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5akRNa1M2MW9yQ2YwM1doT3VFaDZfclQtUUxMN3h2MGxtNmxVaUNuR0tQdHNPWkdYUTlMbm5WZzJYazhhT1d1VE1kN20ybm8zc0U4MV9IREk2b2VkbnlacUhSWk80QQ?oc=5",
+      "source": "편의점 신제품",
+      "lang": "ko",
+      "category": "소비자·시장",
+      "is_cvs": true,
+      "summary": [
+        "외식 물가 상승으로 인해 가성비를 중시하는 소비자가 늘면서 편의점 및 도시락 전문점 매출이 증가함",
+        "고물가 기조가 지속됨에 따라 합리적인 가격의 간편식(HMR)을 찾는 수요가 더욱 확대될 전망"
+      ],
+      "keywords": [
+        "편의점",
+        "도시락",
+        "외식 물가",
+        "가성비"
+      ],
+      "kw_cats": {
+        "편의점": "brand",
+        "도시락": "food_cat",
+        "외식 물가": "trend",
+        "가성비": "trend"
       },
       "date": "2026-10-28T07:00:00+00:00"
     },
@@ -28834,15 +28860,15 @@
         "외국인 선호도를 반영하여 닭날개 부위를 활용한 신제품 출시"
       ],
       "keywords": [
+        "세븐일레븐",
         "치킨",
         "닭날개",
-        "세븐일레븐",
         "외국인 관광객"
       ],
       "kw_cats": {
+        "세븐일레븐": "brand",
         "치킨": "food_cat",
         "닭날개": "food_cat",
-        "세븐일레븐": "brand",
         "외국인 관광객": "trend"
       },
       "date": "2026-10-20T07:00:00+00:00"
@@ -32560,6 +32586,30 @@
       "date": "2026-10-19T07:00:00+00:00"
     },
     {
+      "id": "6f7163a77232",
+      "title": "세븐일레븐 '시경 pick' 비빔밥 50만개 팔렸다…제철 배추 신제품 출시 - 뉴스저널리즘",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaRUNkUEQ0UXhLQmNuMjZIY3NTU2thZ1BHd1d6UUFVZ200MDFDVWNjZ2hILUpzZmxLbUdnQnpDMlF3N0lFSjRwTURMMTNEY0gtLXlBeU5tbktlSlNXN1NYdlVYZnNiX2I4bWJj?oc=5",
+      "source": "세븐일레븐 소식",
+      "lang": "ko",
+      "category": "신제품·NPD",
+      "is_cvs": true,
+      "summary": [
+        "세븐일레븐 '시경 pick' 비빔밥 시리즈 누적 판매량 50만 개 돌파",
+        "제철 식재료인 배추를 활용한 신제품 출시로 라인업 확대"
+      ],
+      "keywords": [
+        "비빔밥",
+        "세븐일레븐",
+        "배추"
+      ],
+      "kw_cats": {
+        "비빔밥": "food_cat",
+        "세븐일레븐": "brand",
+        "배추": "ingredient"
+      },
+      "date": "2026-10-19T07:00:00+00:00"
+    },
+    {
       "id": "671ae3d9fbbc",
       "title": "[주방대장 민쿡] 회전율 높이는 주방 트래픽 개선",
       "url": "https://cooknchefnews.com/news/view/1065593850810213",
@@ -33728,30 +33778,6 @@
         "토종오리": "ingredient"
       },
       "date": "2026-10-19T02:00:00+00:00"
-    },
-    {
-      "id": "6f7163a77232",
-      "title": "세븐일레븐 '시경 pick' 비빔밥 50만개 팔렸다…제철 배추 신제품 출시 - 뉴스저널리즘",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaRUNkUEQ0UXhLQmNuMjZIY3NTU2thZ1BHd1d6UUFVZ200MDFDVWNjZ2hILUpzZmxLbUdnQnpDMlF3N0lFSjRwTURMMTNEY0gtLXlBeU5tbktlSlNXN1NYdlVYZnNiX2I4bWJj?oc=5",
-      "source": "세븐일레븐 소식",
-      "lang": "ko",
-      "category": "신제품·NPD",
-      "is_cvs": true,
-      "summary": [
-        "세븐일레븐 '시경 pick' 비빔밥 시리즈 누적 판매량 50만 개 돌파",
-        "제철 식재료인 배추를 활용한 신제품 출시로 라인업 확대"
-      ],
-      "keywords": [
-        "비빔밥",
-        "세븐일레븐",
-        "배추"
-      ],
-      "kw_cats": {
-        "비빔밥": "food_cat",
-        "세븐일레븐": "brand",
-        "배추": "ingredient"
-      },
-      "date": "2026-10-19T01:56:28+00:00"
     },
     {
       "id": "10dfcca40925",
