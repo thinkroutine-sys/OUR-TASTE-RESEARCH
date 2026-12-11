@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T12:57:04.992303+00:00",
+  "updated": "2026-12-11T12:46:40.894189+00:00",
   "total": 3145,
   "articles": [
     {
@@ -8786,17 +8786,24 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5akRNa1M2MW9yQ2YwM1doT3VFaDZfclQtUUxMN3h2MGxtNmxVaUNuR0tQdHNPWkdYUTlMbm5WZzJYazhhT1d1VE1kN20ybm8zc0U4MV9IREk2b2VkbnlacUhSWk80QQ?oc=5",
       "source": "편의점 신제품",
       "lang": "ko",
-      "category": "채널·유통",
+      "category": "소비자·시장",
       "is_cvs": true,
-      "summary": "[업계는 지금]밥 한 끼 가격도 부담…외식 물가 오르자 편의점·도시락 전문점 판매 '쑥' &nbsp;&nbsp; 푸드투데이",
-      "keywords": [
-        "업계",
-        "지금",
-        "가격",
-        "부담",
-        "외식"
+      "summary": [
+        "외식 물가 상승으로 인해 가성비를 중시하는 소비자가 늘면서 편의점 및 도시락 전문점 매출이 증가함",
+        "고물가 기조가 지속됨에 따라 합리적인 가격의 간편식(HMR)을 찾는 수요가 더욱 확대될 전망"
       ],
-      "kw_cats": {},
+      "keywords": [
+        "편의점",
+        "도시락",
+        "외식 물가",
+        "가성비"
+      ],
+      "kw_cats": {
+        "편의점": "brand",
+        "도시락": "food_cat",
+        "외식 물가": "trend",
+        "가성비": "trend"
+      },
       "date": "2026-10-28T07:00:00+00:00"
     },
     {
@@ -28810,17 +28817,22 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EQVZmMjl4ZU9ldmtjY2RrREhHemg5dTVxQUJ3eEJsMEgxNkstZ2I0T0ZMMDVhY3V1ZXBJLVhlM2J4cnFyTXVERnFzclhoQWFqZWZsc2hGWXVHRWvSAWBBVV95cUxOWlN0MWxJWFFBakktRnd0eXhMSUxMREd6UVlIOW93Z2tRMUl0U2VGV0VtNlhERy1OQWFrX0prVHhhRWV1aTNqTmRFLXBNRXEwT29HcldUR01JdkFUR1ZDVU0?oc=5",
       "source": "세븐일레븐 소식",
       "lang": "ko",
-      "category": "신제품·NPD",
+      "category": "소비자·시장",
       "is_cvs": true,
-      "summary": "세븐일레븐, 외국인 치킨 매출 63% 증가…신제품 출시로 공략 &nbsp;&nbsp; 연합뉴스",
-      "keywords": [
-        "세븐일레븐",
-        "외국인",
-        "치킨",
-        "매출",
-        "증가"
+      "summary": [
+        "세븐일레븐의 외국인 대상 치킨 매출이 전년 대비 63% 증가하며 높은 성장세 기록",
+        "외국인 관광객의 편의점 치킨 수요 증가에 대응하여 신제품 출시 및 공략 강화"
       ],
-      "kw_cats": {},
+      "keywords": [
+        "치킨",
+        "세븐일레븐",
+        "외국인 관광객"
+      ],
+      "kw_cats": {
+        "치킨": "food_cat",
+        "세븐일레븐": "brand",
+        "외국인 관광객": "trend"
+      },
       "date": "2026-10-20T07:00:00+00:00"
     },
     {
