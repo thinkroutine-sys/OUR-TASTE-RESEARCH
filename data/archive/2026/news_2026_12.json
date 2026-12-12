@@ -1,7 +1,566 @@
 {
-  "updated": "2026-12-11T12:46:40.677597+00:00",
-  "total": 1235,
+  "updated": "2026-12-12T12:24:38.997420+00:00",
+  "total": 1259,
   "articles": [
+    {
+      "id": "7f41a396a731",
+      "title": "비건 니트 바이오 나일론, 식물 발효 거쳐 생산",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=420966",
+      "source": "비건뉴스",
+      "lang": "ko",
+      "category": "식재료·원료",
+      "is_cvs": false,
+      "summary": [
+        "니트웨어 브랜드 Shone, 식물 발효 기반 바이오 나일론 소재로 비건 인증 획득",
+        "동물성 원료인 양모를 대체하는 지속 가능한 비건 소재 활용 확대"
+      ],
+      "keywords": [
+        "바이오 나일론",
+        "비건",
+        "Shone"
+      ],
+      "kw_cats": {
+        "바이오 나일론": "ingredient",
+        "비건": "trend",
+        "Shone": "brand"
+      },
+      "date": "2026-12-12T11:40:45+00:00"
+    },
+    {
+      "id": "3652840e0c22",
+      "title": "셀러리악 생채로 만드는 식물성 레물라드",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=420962",
+      "source": "비건뉴스",
+      "lang": "ko",
+      "category": "식재료·원료",
+      "is_cvs": false,
+      "summary": [
+        "셀러리악을 활용한 비건 레물라드 레시피 소개",
+        "아삭한 식감과 산뜻한 맛을 강조한 식물성 샐러드 메뉴 제안"
+      ],
+      "keywords": [
+        "셀러리악",
+        "비건 마요네즈",
+        "레물라드"
+      ],
+      "kw_cats": {
+        "셀러리악": "ingredient",
+        "비건 마요네즈": "ingredient",
+        "레물라드": "food_cat"
+      },
+      "date": "2026-12-12T11:32:33+00:00"
+    },
+    {
+      "id": "b21299f7ee03",
+      "title": "남은 빵, 맥아 대체율은? 양조 실험서 30~50% 확인",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=420959",
+      "source": "비건뉴스",
+      "lang": "ko",
+      "category": "식재료·원료",
+      "is_cvs": false,
+      "summary": [
+        "남은 빵을 맥주 양조 시 맥아 대체 원료로 활용 가능",
+        "실험 결과 맥아 무게 대비 30~50%까지 대체 비율 확인"
+      ],
+      "keywords": [
+        "맥아",
+        "빵",
+        "맥주"
+      ],
+      "kw_cats": {
+        "맥아": "ingredient",
+        "빵": "ingredient",
+        "맥주": "food_cat"
+      },
+      "date": "2026-12-12T11:26:33+00:00"
+    },
+    {
+      "id": "9b3a496326a1",
+      "title": "“가운데는 왜 비었을까”…헝가리 굴뚝빵의 굽는 원리",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=420958",
+      "source": "비건뉴스",
+      "lang": "ko",
+      "category": "식재료·원료",
+      "is_cvs": false,
+      "summary": [
+        "헝가리 굴뚝빵의 가운데가 빈 이유는 반죽을 원통형 막대에 감아 굽는 제조 방식 때문임",
+        "발효로 부풀어 구멍이 생기는 일반적인 빵과 달리 물리적 구조에 의해 형성되는 특징을 가짐"
+      ],
+      "keywords": [
+        "굴뚝빵"
+      ],
+      "kw_cats": {
+        "굴뚝빵": "food_cat"
+      },
+      "date": "2026-12-12T11:24:38+00:00"
+    },
+    {
+      "id": "e60602f4d87a",
+      "title": "식량시스템 대시보드로 보는 각국 식품 시스템 성적표, 무엇이 개선의 출발점인가",
+      "url": "https://vegilog.com/food-systems-dashboard-country-profiles-insights/",
+      "source": "베지로그",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "Food Systems Countdown Initiative가 193개국 식품 시스템 성적표를 담은 대시보드 공개",
+        "온실가스, 건강한 식단 비용, 초가공식품 등 44개 지표를 통해 식품 시스템 전환 우선순위 제시"
+      ],
+      "keywords": [
+        "식량시스템",
+        "초가공식품"
+      ],
+      "kw_cats": {
+        "식량시스템": "trend",
+        "초가공식품": "trend"
+      },
+      "date": "2026-12-12T10:06:28+00:00"
+    },
+    {
+      "id": "b06dd8ddc031",
+      "title": "[포토] 추위에도 북적이는 서울 세종로공원 서로장터",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210577",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "채널·유통",
+      "is_cvs": false,
+      "summary": [
+        "서울시 주최 '서로장터' 운영을 통한 지역 특산물 및 겨울 간식 판매",
+        "추운 날씨 속 겨울철 길거리 간식에 대한 소비자 수요 확인"
+      ],
+      "keywords": [
+        "호떡",
+        "호두과자",
+        "겨울 간식"
+      ],
+      "kw_cats": {
+        "호떡": "food_cat",
+        "호두과자": "food_cat",
+        "겨울 간식": "trend"
+      },
+      "date": "2026-12-12T09:57:08+00:00"
+    },
+    {
+      "id": "7da0caad4373",
+      "title": "[우마이 일본] 미역국 대신 이것? 日, 탄생의미식",
+      "url": "https://cooknchefnews.com/news/view/1065587774209348",
+      "source": "쿡앤셰프",
+      "lang": "ko",
+      "category": "소비자·시장",
+      "is_cvs": false,
+      "summary": [
+        "한국의 미역국과 같은 일본의 출산 후 회복식 문화 소개",
+        "일본은 지역과 시대에 따라 다양한 산후 회복식 메뉴가 존재함"
+      ],
+      "keywords": [
+        "산후 회복식",
+        "일본 식문화"
+      ],
+      "kw_cats": {
+        "산후 회복식": "trend",
+        "일본 식문화": "trend"
+      },
+      "date": "2026-12-12T06:01:54+00:00"
+    },
+    {
+      "id": "b7f1f0a45016",
+      "title": "[정용선의 ‘알짜 돈지식’] (8) 은퇴 후 건강보험료",
+      "url": "https://cooknchefnews.com/news/view/1065589323314806",
+      "source": "쿡앤셰프",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "퇴직 후 지역가입자로 전환 시 건강보험료 부담 증가 이슈",
+        "소득뿐만 아니라 재산(주택, 토지 등)에도 보험료가 부과되는 구조적 특징"
+      ],
+      "keywords": [
+        "건강보험료",
+        "정용선",
+        "알짜",
+        "돈지식",
+        "은퇴"
+      ],
+      "kw_cats": {},
+      "date": "2026-12-12T06:00:20+00:00"
+    },
+    {
+      "id": "3b44f7296a3d",
+      "title": "편의점 빵도 원료 차별화…삼립 미각제빵소, 프리미엄 베이커리 6종 출시 - 신아일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEeHltRjBKRjRZZWNnUGdNN1l5THllYmxNbmY3bWk1eVJzVEsxNnZVSjFMRjFCVXBNYzgtR08xeTVvRmQ0bnJWYktGekp5OUtDNE9keDRFbHZnbmhJWXUyVjI1TVI0NVA3ODNIdzllREg?oc=5",
+      "source": "편의점 신제품",
+      "lang": "ko",
+      "category": "신제품·NPD",
+      "is_cvs": true,
+      "summary": [
+        "삼립 '미각제빵소' 브랜드의 프리미엄 베이커리 신제품 6종 출시",
+        "고품질 원료 사용을 통한 편의점 빵의 프리미엄화 전략"
+      ],
+      "keywords": [
+        "미각제빵소",
+        "베이커리",
+        "프리미엄"
+      ],
+      "kw_cats": {
+        "미각제빵소": "brand",
+        "베이커리": "food_cat",
+        "프리미엄": "trend"
+      },
+      "date": "2026-12-11T23:10:00+00:00"
+    },
+    {
+      "id": "9c5fb9673ac5",
+      "title": "인앤아웃 버거, 뉴멕시코주 첫 진출 및 신규 지역 확장 추진",
+      "url": "https://www.nrn.com/quick-service/in-n-out-burger-to-open-in-new-mexico-for-first-time",
+      "source": "Nation's Restaurant News",
+      "lang": "en",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "인앤아웃 버거가 뉴멕시코주에 첫 매장을 오픈하며 시장 확장에 나섬",
+        "아칸소, 미시시피, 오클라호마주를 대상으로 신규 매장 부지를 물색 중"
+      ],
+      "keywords": [
+        "인앤아웃 버거"
+      ],
+      "kw_cats": {
+        "인앤아웃 버거": "brand"
+      },
+      "date": "2026-12-11T21:29:38+00:00"
+    },
+    {
+      "id": "024d7836e4ca",
+      "title": "2027년 외식 기술에 대한 5가지 전망",
+      "url": "https://www.nrn.com/restaurant-technology/5-restaurant-tech-hot-takes-for-2027",
+      "source": "Nation's Restaurant News",
+      "lang": "en",
+      "category": "소비자·시장",
+      "is_cvs": false,
+      "summary": [
+        "2026년의 기술적 교훈을 바탕으로 한 2027년 외식 산업 기술 전망",
+        "외식업계의 디지털 전환 및 기술 도입 트렌드 분석"
+      ],
+      "keywords": [
+        "restaurant tech"
+      ],
+      "kw_cats": {
+        "restaurant tech": "trend"
+      },
+      "date": "2026-12-11T21:13:03+00:00"
+    },
+    {
+      "id": "b2ae4a9b4c5a",
+      "title": "신메뉴 출시: 랍스터 토르티야 수프와 PB&J 사제락",
+      "url": "https://www.nrn.com/independent-restaurants/new-on-the-menu-lobster-tortilla-soup-and-a-pb-j-sazerac",
+      "source": "Nation's Restaurant News",
+      "lang": "en",
+      "category": "신제품·NPD",
+      "is_cvs": false,
+      "summary": [
+        "랍스터 토르티야 수프, 그래스호퍼 토스타다 등 이색적인 신메뉴 공개",
+        "베트남 스타일의 파스타와 흑임자 디저트 등 퓨전 메뉴 트렌드 반영"
+      ],
+      "keywords": [
+        "랍스터 토르티야 수프",
+        "그래스호퍼 토스타다",
+        "베트남식 파스타",
+        "흑임자",
+        "퓨전"
+      ],
+      "kw_cats": {
+        "랍스터 토르티야 수프": "food_cat",
+        "그래스호퍼 토스타다": "food_cat",
+        "베트남식 파스타": "food_cat",
+        "흑임자": "ingredient",
+        "퓨전": "trend"
+      },
+      "date": "2026-12-11T19:10:22+00:00"
+    },
+    {
+      "id": "40d86fe5056d",
+      "title": "유튜버의 조이라이드 캔디 브랜드, 몬델레즈의 소송이 '공정한 경쟁을 저해한다'고 주장",
+      "url": "https://www.fooddive.com/news/joyride-candy-says-mondelez-lawsuit-hurts-competition/877086/",
+      "source": "Food Dive",
+      "lang": "en",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "유튜버의 캔디 브랜드 '조이라이드'가 몬델레즈의 상표권 침해 소송에 대해 공정한 경쟁을 막으려는 시도라고 반박함",
+        "몬델레즈는 조이라이드가 자사의 인기 제품인 '사워 패치 키즈'를 불법적으로 모방했다고 주장함"
+      ],
+      "keywords": [
+        "Joyride",
+        "Mondelēz",
+        "Sour Patch Kids"
+      ],
+      "kw_cats": {
+        "Joyride": "brand",
+        "Mondelēz": "brand",
+        "Sour Patch Kids": "brand"
+      },
+      "date": "2026-12-11T19:00:00+00:00"
+    },
+    {
+      "id": "5b2b26fe329f",
+      "title": "X세대는 무엇을 먹는가?",
+      "url": "https://www.foodnavigator.com/Article/2026/12/11/gen-x-food-trends/",
+      "source": "Food Navigator",
+      "lang": "en",
+      "category": "소비자·시장",
+      "is_cvs": false,
+      "summary": [
+        "X세대의 식습관 및 소비 트렌드 분석"
+      ],
+      "keywords": [
+        "What",
+        "Gen"
+      ],
+      "kw_cats": {},
+      "date": "2026-12-11T18:39:45.822000+00:00"
+    },
+    {
+      "id": "d8215ba1d23b",
+      "title": "트루 푸드 키친, 타코벨, 잭인더박스 레스토랑 데일리 뉴스",
+      "url": "https://www.nrn.com/quick-service/true-food-kitchen-taco-bell-and-jack-in-the-box",
+      "source": "Nation's Restaurant News",
+      "lang": "en",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "트루 푸드 키친, 타코벨, 잭인더박스의 최신 브랜드 소식 전달",
+        "외식 업계 주요 헤드라인 요약"
+      ],
+      "keywords": [
+        "True Food Kitchen",
+        "Taco Bell",
+        "Jack in the Box"
+      ],
+      "kw_cats": {
+        "True Food Kitchen": "brand",
+        "Taco Bell": "brand",
+        "Jack in the Box": "brand"
+      },
+      "date": "2026-12-11T18:25:43+00:00"
+    },
+    {
+      "id": "56983f322c77",
+      "title": "코스트코, 관세 환급액 4억 8,900만 달러 달성 및 커클랜드 시그니처 가격 인하",
+      "url": "https://www.foodnavigator.com/Article/2026/12/11/costco-cuts-kirkland-prices-with-489m-in-tariff-refunds/",
+      "source": "Food Navigator",
+      "lang": "en",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "코스트코가 관세 환급을 통해 확보한 4억 8,900만 달러를 활용하여 자체 브랜드인 커클랜드 시그니처 제품의 가격을 인하함",
+        "물가 상승 압박 속에서 가격 경쟁력을 강화하여 고객 충성도를 높이고 시장 점유율을 방어하려는 전략"
+      ],
+      "keywords": [
+        "Costco",
+        "Kirkland Signature",
+        "pricing"
+      ],
+      "kw_cats": {
+        "Costco": "brand",
+        "Kirkland Signature": "brand",
+        "pricing": "trend"
+      },
+      "date": "2026-12-11T18:24:15.058000+00:00"
+    },
+    {
+      "id": "b3cbf981d82a",
+      "title": "Gen Korean BBQ 레스토랑 47개점, 1억 달러에 매각 완료",
+      "url": "https://www.nrn.com/casual-dining/deal-to-sell-47-gen-korean-bbq-restaurants-for-100m-is-finalized",
+      "source": "Nation's Restaurant News",
+      "lang": "en",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "LA 기반의 멀티 컨셉 운영사 Chubby Group이 Gen Korean BBQ 레스토랑 47개점을 1억 달러에 인수",
+        "이번 달부터 단계적으로 운영권 인수 절차 착수"
+      ],
+      "keywords": [
+        "Gen Korean BBQ",
+        "Chubby Group"
+      ],
+      "kw_cats": {
+        "Gen Korean BBQ": "brand",
+        "Chubby Group": "brand"
+      },
+      "date": "2026-12-11T16:50:48+00:00"
+    },
+    {
+      "id": "23a610730a05",
+      "title": "리틀시저스, NFL과의 글로벌 파트너십 확대",
+      "url": "https://www.nrn.com/quick-service/little-caesars-expands-its-nfl-partnership-globally",
+      "source": "Nation's Restaurant News",
+      "lang": "en",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "리틀시저스가 NFL 공식 피자 스폰서로서의 파트너십을 다년간 연장함",
+        "이번 계약을 통해 리틀시저스의 글로벌 시장 내 브랜드 입지 강화 전략 추진"
+      ],
+      "keywords": [
+        "Little Caesars",
+        "NFL",
+        "pizza"
+      ],
+      "kw_cats": {
+        "Little Caesars": "brand",
+        "NFL": "brand",
+        "pizza": "food_cat"
+      },
+      "date": "2026-12-11T16:40:19+00:00"
+    },
+    {
+      "id": "3f2f898ef92a",
+      "title": "허쉬부터 제너럴 밀스까지, 식품 대기업들의 대대적인 구조조정 물결",
+      "url": "https://www.fooddive.com/news/food-bev-restructuring-hershey-general-mills/877068/",
+      "source": "Food Dive",
+      "lang": "en",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "허쉬, 제너럴 밀스 등 주요 식품 기업들이 성장 촉진과 수익성 개선을 위해 공격적인 사업 재편을 단행함",
+        "글로벌 식품 업계 전반에 걸쳐 경영 효율화를 위한 구조조정 움직임이 확산되고 있음"
+      ],
+      "keywords": [
+        "Hershey",
+        "General Mills"
+      ],
+      "kw_cats": {
+        "Hershey": "brand",
+        "General Mills": "brand"
+      },
+      "date": "2026-12-11T15:57:00+00:00"
+    },
+    {
+      "id": "6ff596afe363",
+      "title": "마스(Mars), 공급망 탄소 배출 감축을 위한 캘리포니아 태양광 발전 계약 체결",
+      "url": "https://www.fooddive.com/news/mars-inks-california-solar-deal-to-cut-supply-chain-emissions/876483/",
+      "source": "Food Dive",
+      "lang": "en",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "스니커즈 제조사 마스(Mars)가 재생 에너지 개발업체 테라젠(Terra-Gen)과 태양광 발전 프로젝트 계약을 체결함",
+        "공급망 전반의 탄소 배출량을 줄이고 지속 가능한 경영을 강화하기 위한 전략적 행보"
+      ],
+      "keywords": [
+        "Mars"
+      ],
+      "kw_cats": {
+        "Mars": "brand"
+      },
+      "date": "2026-12-11T15:36:00+00:00"
+    },
+    {
+      "id": "bbf89895cc9b",
+      "title": "메뉴 트래커: 타코벨, 파리바게뜨, 쿠라 스시 등 신메뉴 출시",
+      "url": "https://www.nrn.com/menu-trends/menu-tracker-new-items-from-taco-bell-paris-baguette-and-kura-sushi",
+      "source": "Nation's Restaurant News",
+      "lang": "en",
+      "category": "신제품·NPD",
+      "is_cvs": false,
+      "summary": [
+        "타코벨, 파리바게뜨, 쿠라 스시 등 주요 외식 브랜드의 신메뉴 출시 소식",
+        "배드 애스 커피, 차기, 클린 이츠, 그리말디스 피자 등 다양한 브랜드의 메뉴 혁신 동향"
+      ],
+      "keywords": [
+        "Taco Bell",
+        "Paris Baguette",
+        "Kura Sushi",
+        "Bad Ass Coffee of Hawaii",
+        "Chagee"
+      ],
+      "kw_cats": {
+        "Taco Bell": "brand",
+        "Paris Baguette": "brand",
+        "Kura Sushi": "brand",
+        "Bad Ass Coffee of Hawaii": "brand",
+        "Chagee": "brand",
+        "Clean Eatz": "brand",
+        "Grimaldi's Pizzeria": "brand",
+        "Jinya": "brand",
+        "Luke's Lobster": "brand",
+        "MOD Pizza": "brand",
+        "Via 313": "brand",
+        "Voodoo Doughnut": "brand"
+      },
+      "date": "2026-12-11T15:26:42+00:00"
+    },
+    {
+      "id": "51518f1cecae",
+      "title": "도리토스 단백질 라인 신제품 출시 및 사워 패치 키즈의 변신",
+      "url": "https://www.fooddive.com/news/doritos-protein-sweet-spicy-chili-sour-patch-kids-crunch-kings-hawaiian-gingerbread/877070/",
+      "source": "Food Dive",
+      "lang": "en",
+      "category": "신제품·NPD",
+      "is_cvs": false,
+      "summary": [
+        "펩시코의 도리토스 단백질 라인업에 새로운 맛 추가",
+        "킹스 하와이안의 홀리데이 시즌 한정 브레드 롤 출시"
+      ],
+      "keywords": [
+        "Doritos",
+        "Sour Patch Kids",
+        "Kings Hawaiian",
+        "protein",
+        "snack"
+      ],
+      "kw_cats": {
+        "Doritos": "brand",
+        "Sour Patch Kids": "brand",
+        "Kings Hawaiian": "brand",
+        "protein": "trend",
+        "snack": "food_cat"
+      },
+      "date": "2026-12-11T15:01:00+00:00"
+    },
+    {
+      "id": "6ab583e620fa",
+      "title": "[미국] FDA, 표준규격 적용 식품에 소금 대체재 사용 허용",
+      "url": "https://www.kati.net/board/exportNewsView.do?board_seq=107131&menu_dept2=35&menu_dept3=71&dateSearch=year&srchFr=\r\n\t\t\t\t\t\t&srchTo=&srchTp=&srchWord=&page=1&srchGubun=",
+      "source": "KATI 수출정보",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "미국 FDA, 표준규격 식품에 소금 대체재 사용 허용",
+        "나트륨 저감 식품 개발 및 제조 규제 완화"
+      ],
+      "keywords": [
+        "소금 대체재",
+        "나트륨 저감"
+      ],
+      "kw_cats": {
+        "소금 대체재": "ingredient",
+        "나트륨 저감": "trend"
+      },
+      "date": "2026-12-11T15:00:00+00:00"
+    },
+    {
+      "id": "17d61f0c63e3",
+      "title": "AI, 소비재(CPG) 기업의 가장 큰 사각지대를 겨냥하다",
+      "url": "https://www.foodnavigator.com/Article/2026/12/11/how-ai-is-closing-visibility-gaps-across-the-cpg-value-chain/",
+      "source": "Food Navigator",
+      "lang": "en",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "AI 기술이 소비재 기업의 제품 개발 및 시장 예측 과정에서의 데이터 사각지대를 해소하는 핵심 도구로 부상",
+        "소비자 니즈를 정밀하게 분석하여 신제품 성공률을 높이고 공급망 효율성을 개선하는 전략적 활용 증가"
+      ],
+      "keywords": [
+        "CPG",
+        "AI"
+      ],
+      "kw_cats": {
+        "CPG": "brand",
+        "AI": "trend"
+      },
+      "date": "2026-12-11T14:27:16.092000+00:00"
+    },
     {
       "id": "5606d53996f7",
       "title": "콩 단백질 풋내 줄일 때 먼저 볼 효소는 리폭시게나아제",
