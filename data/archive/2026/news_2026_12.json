@@ -1,7 +1,279 @@
 {
-  "updated": "2026-12-12T12:24:38.997420+00:00",
-  "total": 1259,
+  "updated": "2026-12-13T10:05:21.935877+00:00",
+  "total": 1272,
   "articles": [
+    {
+      "id": "db047605766b",
+      "title": "가가와현 쇼유마메, 볶은 잠두를 달큰한 간장에 절인다",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=421652",
+      "source": "비건뉴스",
+      "lang": "ko",
+      "category": "식재료·원료",
+      "is_cvs": false,
+      "summary": [
+        "일본 가가와현의 향토 음식 '쇼유마메'는 말린 잠두를 볶은 뒤 간장 양념에 절여 만드는 콩 반찬임",
+        "삶지 않고 볶는 조리 방식을 통해 고소한 풍미와 식감을 살리는 것이 특징"
+      ],
+      "keywords": [
+        "잠두",
+        "쇼유마메"
+      ],
+      "kw_cats": {
+        "잠두": "ingredient",
+        "쇼유마메": "food_cat"
+      },
+      "date": "2026-12-13T09:41:24+00:00"
+    },
+    {
+      "id": "df9cde2eb3e5",
+      "title": "학봉 종가 죽순밥, 불린 쌀에 다진 죽순 넣어 짓는다",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=421647",
+      "source": "비건뉴스",
+      "lang": "ko",
+      "category": "식재료·원료",
+      "is_cvs": false,
+      "summary": [
+        "장흥 고씨 학봉 종가의 전통 음식인 '죽순밥' 조리법 소개",
+        "죽순을 삶아 우린 뒤 다져서 멥쌀과 함께 짓는 전통 조리 방식 강조"
+      ],
+      "keywords": [
+        "죽순",
+        "죽순밥",
+        "램프쿡"
+      ],
+      "kw_cats": {
+        "죽순": "ingredient",
+        "죽순밥": "food_cat",
+        "램프쿡": "brand"
+      },
+      "date": "2026-12-13T09:33:43+00:00"
+    },
+    {
+      "id": "957973dc419e",
+      "title": "“대추죽, 어떻게 끓일까”…삶은 대추와 밤에 좁쌀 더해",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=421645",
+      "source": "비건뉴스",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "식품의약품안전처가 제공한 대추죽 조리법 및 레시피 정보",
+        "대추, 밤, 좁쌀 등 전통 식재료를 활용한 죽 조리 과정 소개"
+      ],
+      "keywords": [
+        "대추죽",
+        "대추",
+        "밤",
+        "좁쌀"
+      ],
+      "kw_cats": {
+        "대추죽": "food_cat",
+        "대추": "ingredient",
+        "밤": "ingredient",
+        "좁쌀": "ingredient"
+      },
+      "date": "2026-12-13T09:29:42+00:00"
+    },
+    {
+      "id": "b106168ab824",
+      "title": "동물 진료 세부지침에 질병·진료행위 분류 포함 추진",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=421633",
+      "source": "비건뉴스",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "농림축산식품부, 동물 진료 세부지침에 표준 질병명 및 진료행위명 분류 포함 추진",
+        "동물 진료의 권장 표준 고시 개정안 행정예고 및 의견 수렴 진행"
+      ],
+      "keywords": [
+        "진료",
+        "동물",
+        "세부지침",
+        "분류",
+        "질병"
+      ],
+      "kw_cats": {},
+      "date": "2026-12-13T09:06:24+00:00"
+    },
+    {
+      "id": "b5863837e722",
+      "title": "“코송인데 왜 다를까”…싱가포르 커피는 우유가 다르다",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=421627",
+      "source": "비건뉴스",
+      "lang": "ko",
+      "category": "소비자·시장",
+      "is_cvs": false,
+      "summary": [
+        "싱가포르 커피 문화에서 우유 종류에 따른 메뉴 차이(코피 오 코송 vs 코피 시 코송) 소개",
+        "현지 커피 주문 방식 및 식문화에 대한 소비자 정보 제공"
+      ],
+      "keywords": [
+        "싱가포르 커피",
+        "증발유"
+      ],
+      "kw_cats": {
+        "싱가포르 커피": "food_cat",
+        "증발유": "ingredient"
+      },
+      "date": "2026-12-13T08:25:36+00:00"
+    },
+    {
+      "id": "7b7bfaaee67e",
+      "title": "식물성 음료 초고온 살균 때 단백질과 당의 변화",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=421624",
+      "source": "비건뉴스",
+      "lang": "ko",
+      "category": "식재료·원료",
+      "is_cvs": false,
+      "summary": [
+        "식물성 음료의 초고온(UHT) 살균 과정에서 단백질 구조 변화 및 응집 현상 발생",
+        "환원당과 단백질 간의 마이야르 반응이 제품의 입자 상태와 향미에 미치는 영향 분석"
+      ],
+      "keywords": [
+        "식물성 음료",
+        "단백질",
+        "환원당",
+        "마이야르 반응"
+      ],
+      "kw_cats": {
+        "식물성 음료": "food_cat",
+        "단백질": "ingredient",
+        "환원당": "ingredient",
+        "마이야르 반응": "ingredient"
+      },
+      "date": "2026-12-13T08:19:52+00:00"
+    },
+    {
+      "id": "b2e1b3f34a3f",
+      "title": "세븐일레븐, 글로벌 디저트 고객 감사제 실시…7종 20% 할인 - 전자신문",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9TMDJFZDNEaG92TWY0Zm5BS0pNa0dSdktWek04UDB6M3NhaGg2UWxlNGM5ZjNfVEh5d3IweUZXV0gycWFFVG85Q0NaY3lSZw?oc=5",
+      "source": "세븐일레븐 소식",
+      "lang": "ko",
+      "category": "채널·유통",
+      "is_cvs": true,
+      "summary": [
+        "세븐일레븐이 글로벌 디저트 7종을 대상으로 20% 할인하는 고객 감사제 실시",
+        "편의점 디저트 카테고리 강화 및 고객 혜택 확대를 통한 매출 증대 전략"
+      ],
+      "keywords": [
+        "세븐일레븐",
+        "디저트"
+      ],
+      "kw_cats": {
+        "세븐일레븐": "brand",
+        "디저트": "food_cat"
+      },
+      "date": "2026-12-13T00:13:59+00:00"
+    },
+    {
+      "id": "9ccaa0712994",
+      "title": "농협중앙회, 제주 우박 피해 감귤농가 복구 지원…100여명 참여",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210579",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "농협중앙회, 제주 우박 피해 감귤 농가 대상 재해복구 일손돕기 실시",
+        "범농협 임직원 및 농업 관련 단체 참여를 통한 신속한 영농 재개 지원"
+      ],
+      "keywords": [
+        "감귤",
+        "농협중앙회"
+      ],
+      "kw_cats": {
+        "감귤": "food_cat",
+        "농협중앙회": "brand"
+      },
+      "date": "2026-12-12T23:52:00+00:00"
+    },
+    {
+      "id": "e3cfedaced6b",
+      "title": "풀무원, 고객 57만명 개인정보 유출…공동현관 비밀번호까지",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=210578",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "풀무원 공식 온라인 쇼핑몰 '샵풀무원'에서 고객 57만 명의 개인정보 유출 사고 발생",
+        "이름, 전화번호, 주소 외에 공동현관 비밀번호까지 포함되어 2차 피해 우려"
+      ],
+      "keywords": [
+        "풀무원"
+      ],
+      "kw_cats": {
+        "풀무원": "brand"
+      },
+      "date": "2026-12-12T23:46:07+00:00"
+    },
+    {
+      "id": "74c04c97eb7e",
+      "title": "세븐일레븐, 연말 디저트 수요 겨냥 글로벌 인기상품 7종 할인전 - 뉴스후플러스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5IRzVaSFFtNzU3eGp4STFSamQ1WHJjbWVrZGlpQ3R6NzNKZ3NpWFUybGYxQ19VUVhldDFJMXZjd1ZwQUxyaXFHQVRqLWxHcUN6ekd2ekY1OFR5YXFaajBwUlNlWV8wZHdrWGJaOUVB?oc=5",
+      "source": "세븐일레븐 소식",
+      "lang": "ko",
+      "category": "채널·유통",
+      "is_cvs": true,
+      "summary": [
+        "세븐일레븐이 연말 디저트 수요를 겨냥해 글로벌 인기 상품 7종 할인 프로모션 진행",
+        "편의점 채널의 디저트 카테고리 강화 및 연말 시즌 마케팅 전략"
+      ],
+      "keywords": [
+        "세븐일레븐",
+        "디저트"
+      ],
+      "kw_cats": {
+        "세븐일레븐": "brand",
+        "디저트": "food_cat"
+      },
+      "date": "2026-12-12T23:35:56+00:00"
+    },
+    {
+      "id": "63c3a40439fc",
+      "title": "세븐일레븐, 글로벌 인기 디저트 7종 최대 20% 할인 - 스트레이트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SNjUzck5RSUxqVTFURW9wdmp0T0dwUGpzT3RKSWVadFMtcHJ5Z2NLSWl3dmN5cGU0Y1YwZThvbnI2M214QURGMlI4VkREc0gxenU3cEtGWXVvVmFrMEtqWHlOVU9WUF9vcDlVOG9xMVQteTDSAXdBVV95cUxNajRqSHFtUkZtallCbklxMnVKLTJvVldBQ2NQd3BHMEtqcGtRZTU3SXU2U05xSWZSY0ZhangyTzZCSURUejdwNk9YRXdiZTZKRUd2cWQ3YUE4TExZZmFwRHUxUFhxUUcwRmdOZlNQU3RQYnlHVnJrRQ?oc=5",
+      "source": "세븐일레븐 소식",
+      "lang": "ko",
+      "category": "채널·유통",
+      "is_cvs": true,
+      "summary": [
+        "세븐일레븐, 글로벌 인기 디저트 7종 할인 프로모션 진행",
+        "최대 20% 할인 혜택을 통해 디저트 카테고리 매출 활성화 도모"
+      ],
+      "keywords": [
+        "세븐일레븐",
+        "디저트"
+      ],
+      "kw_cats": {
+        "세븐일레븐": "brand",
+        "디저트": "food_cat"
+      },
+      "date": "2026-12-12T23:20:00+00:00"
+    },
+    {
+      "id": "619bae77d0a7",
+      "title": "세븐일레븐, 일본 직소싱 디저트 7종 판매 확대 - 로이슈",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGVUVGZzd1cFZrUFJhM1ZBeDR5ZGJXNndXM3ZpSnlOWUFBMkN4VnNiVFdEUFBUdjlKdEZlRngtYzFOM2pVU3FBb2lYY3NfSUYtT3VBSXJTZEdrMWJBWVF0Q0p1dGlTSVNaQ0tuLTZTYkotUVZMUTRKT1hB?oc=5",
+      "source": "세븐일레븐 소식",
+      "lang": "ko",
+      "category": "신제품·NPD",
+      "is_cvs": true,
+      "summary": [
+        "세븐일레븐이 일본 현지에서 직소싱한 디저트 7종의 판매를 확대함",
+        "해외 인기 디저트 상품 도입을 통해 편의점 디저트 경쟁력 강화"
+      ],
+      "keywords": [
+        "디저트",
+        "세븐일레븐"
+      ],
+      "kw_cats": {
+        "디저트": "food_cat",
+        "세븐일레븐": "brand"
+      },
+      "date": "2026-12-12T22:45:12+00:00"
+    },
     {
       "id": "7f41a396a731",
       "title": "비건 니트 바이오 나일론, 식물 발효 거쳐 생산",
@@ -5697,6 +5969,30 @@
       ],
       "kw_cats": {},
       "date": "2026-12-09T22:21:50+00:00"
+    },
+    {
+      "id": "7f875b56c878",
+      "title": "세븐일레븐, 성시경 협업 라면 2탄 ‘놀면리얼소고기육개장칼면’ 출시 - 팝콘뉴스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhbGtqVjhlbWlZOThOZjVRUi1oMU5obTMtTlVIZzNZME5WSWtPdnljYlBYT3Znb0c3YTl2c0lzNjM0UXBWaW0tM2VtcUpaM21TRWVaUmdPMEpxRzBwMWc1M3pCSkZ2WV9VREdyWk9FQdIBckFVX3lxTFBXMl9CYnBDTmJJbXZyLW91a1VxN0ttR3RDcHM2MHBQRm1oczUyV19IN2ZCb3c4ZWZLZVhFY3JkS0ZsWUVUTTJINkhNVVpVWE9JTzVxdGZQODNLa20wVTl6d0lST3V3ajF3SGZ4QXVDZXlhZw?oc=5",
+      "source": "세븐일레븐 소식",
+      "lang": "ko",
+      "category": "신제품·NPD",
+      "is_cvs": true,
+      "summary": [
+        "세븐일레븐이 성시경과 협업한 라면 시리즈 2탄 '놀면리얼소고기육개장칼면'을 출시함",
+        "유명인 협업을 통해 차별화된 맛과 품질을 강조한 편의점 간편식 라인업 강화"
+      ],
+      "keywords": [
+        "라면",
+        "세븐일레븐",
+        "성시경"
+      ],
+      "kw_cats": {
+        "라면": "food_cat",
+        "세븐일레븐": "brand",
+        "성시경": "brand"
+      },
+      "date": "2026-12-09T22:11:38+00:00"
     },
     {
       "id": "ab4955233e97",
