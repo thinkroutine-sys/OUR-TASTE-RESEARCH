@@ -1,7 +1,1334 @@
 {
-  "updated": "2026-12-31T04:06:03.440288+00:00",
-  "total": 2802,
+  "updated": "2027-01-01T03:55:35.560077+00:00",
+  "total": 2862,
   "articles": [
+    {
+      "id": "f84fed2c5400",
+      "title": "[신년사] 송미령 농림축산식품부 장관 “변화의 씨앗에서 풍성한 결실로, 현장이 체감하는 농정 대전환”",
+      "url": "http://www.foodnews.co.kr/news/articleView.html?idxno=121663",
+      "source": "식품저널",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "농림축산식품부, 2027년 정미년 신년사 발표",
+        "농업·농촌의 변화를 통한 농정 대전환 및 성과 구체화 강조"
+      ],
+      "keywords": [
+        "결실",
+        "농림축산식품",
+        "변화",
+        "풍성한",
+        "농정"
+      ],
+      "kw_cats": {},
+      "date": "2026-12-31T15:00:00+00:00"
+    },
+    {
+      "id": "8dfbe990b876",
+      "title": "[신년사] 정용진 신세계그룹 회장 “AI로 비즈니스 재설계…승계자 아닌 창업자 자세로 일할 것”",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36985",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "정용진 신세계그룹 회장이 2027년 경영 화두로 '진정한 주주 친화 기업'과 '완전히 다른 새로움'을 제시",
+        "AI 기반 비즈니스 모델 재설계 및 기존 유통 사업의 경쟁력 혁신을 통한 성장동력 확보 추진"
+      ],
+      "keywords": [
+        "신세계그룹",
+        "AI"
+      ],
+      "kw_cats": {
+        "신세계그룹": "brand",
+        "AI": "trend"
+      },
+      "date": "2026-12-31T15:00:00+00:00"
+    },
+    {
+      "id": "2fdb0b6b0a12",
+      "title": "[신년사] 박준기 농경연 원장 “농업·농촌 구조적 문제 해결…미래 농정 선도할 정책 대안 제시”",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36984",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "한국농촌경제연구원, 2027년 농업·농촌 구조적 문제 해결을 위한 중장기 정책연구 강화",
+        "기후변화, AI 등 불확실성에 대응하는 선제적 농정 정책 대안 제시"
+      ],
+      "keywords": [
+        "한국농촌경제연구원"
+      ],
+      "kw_cats": {
+        "한국농촌경제연구원": "brand"
+      },
+      "date": "2026-12-31T15:00:00+00:00"
+    },
+    {
+      "id": "5ef380f085d5",
+      "title": "[신년사] 박수진 축평원장 “연내 소 등급판정 전 물량 AI 적용…축산유통 디지털 전환 가속”",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36983",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "축산물품질평가원, 2027년까지 소 등급판정 전 물량에 AI 기술 도입",
+        "데이터 기반의 축산유통 디지털 전환을 통해 품질평가 정확성 및 농가 생산성 향상 도모"
+      ],
+      "keywords": [
+        "축산물품질평가원"
+      ],
+      "kw_cats": {
+        "축산물품질평가원": "brand"
+      },
+      "date": "2026-12-31T15:00:00+00:00"
+    },
+    {
+      "id": "100b517e3e33",
+      "title": "[신년사] 이승돈 농진청장 “AI 농업 대전환…기술개발 실적보다 농가소득 향상으로 평가받겠다”",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36982",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "농촌진흥청, 2027년까지 농업 전반에 AI 기술을 접목하는 AX(AI Transformation) 본격화",
+        "연구개발 성과를 기술적 지표가 아닌 농가 소득 향상과 경영비 절감으로 입증하겠다는 전략"
+      ],
+      "keywords": [
+        "AI 농업",
+        "농촌진흥청"
+      ],
+      "kw_cats": {
+        "AI 농업": "trend",
+        "농촌진흥청": "brand"
+      },
+      "date": "2026-12-31T15:00:00+00:00"
+    },
+    {
+      "id": "1b7706c20b4a",
+      "title": "[신년사] 김호 농특위원장 “농어업 국가전략산업 위상 높이고 실질적 제도 개선 이끌 것”",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36980",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "농어업을 국가전략산업으로 격상하고 식량안보 및 공익적 가치를 강화하기 위한 제도적 기반 마련",
+        "농어업계와의 소통 및 정책 조정 기능을 강화하여 실질적인 현장 변화와 제도 개선 추진"
+      ],
+      "keywords": [
+        "식량안보"
+      ],
+      "kw_cats": {
+        "식량안보": "trend"
+      },
+      "date": "2026-12-31T15:00:00+00:00"
+    },
+    {
+      "id": "7e535691dcda",
+      "title": "[신년사] 송미령 농식품부 장관 “농정 대전환, 이제는 체감할 수 있는 성과로 답할 때”",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36979",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "농림축산식품부, 2027년까지 농정 대전환의 실질적 성과 창출 목표",
+        "식량안보 강화, K-푸드 수출 확대, 푸드테크 및 그린바이오 산업 육성 추진"
+      ],
+      "keywords": [
+        "K-푸드",
+        "푸드테크",
+        "그린바이오"
+      ],
+      "kw_cats": {
+        "K-푸드": "trend",
+        "푸드테크": "trend",
+        "그린바이오": "trend"
+      },
+      "date": "2026-12-31T15:00:00+00:00"
+    },
+    {
+      "id": "93e7cc466d70",
+      "title": "[Insight-2026 식품 소비트렌드] 아낄 땐 아끼고 쓸 땐 쓴다…‘선택적 소비’의 시대",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36976",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "소비자·시장",
+      "is_cvs": true,
+      "summary": [
+        "2026년 식품 소비의 핵심은 자신의 가치관과 상황에 따라 지출 우선순위를 정하는 '선택적 소비'",
+        "고물가 속 가성비와 프리미엄을 동시에 추구하며, 건강(저당·저나트륨·고단백)과 취향 중심의 소비 패턴 강화"
+      ],
+      "keywords": [
+        "프리미엄 디저트",
+        "고단백",
+        "선택적 소비",
+        "HMR"
+      ],
+      "kw_cats": {
+        "프리미엄 디저트": "food_cat",
+        "고단백": "ingredient",
+        "선택적 소비": "trend",
+        "HMR": "food_cat"
+      },
+      "date": "2026-12-31T10:58:00+00:00"
+    },
+    {
+      "id": "d5645ee5d911",
+      "title": "[詳報-2026식품소비행태] ② 쌀 소비 감소의 해법, ‘아침 한 끼’에 있다…바뀐 식생활 속 쌀의 경쟁력 높여야",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36736",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "소비자·시장",
+      "is_cvs": false,
+      "summary": [
+        "쌀 소비 감소 대응을 위해 전통적 식생활 회귀보다 변화된 식생활 구조 내에서의 기회 확대 필요",
+        "세대별 쌀 소비 차이가 아침 식사에 집중됨에 따라 편의성과 다양성을 갖춘 아침용 쌀 가공식품 개발이 핵심 전략으로 제시"
+      ],
+      "keywords": [
+        "쌀 가공식품",
+        "아침 식사"
+      ],
+      "kw_cats": {
+        "쌀 가공식품": "food_cat",
+        "아침 식사": "trend"
+      },
+      "date": "2026-12-31T10:54:00+00:00"
+    },
+    {
+      "id": "37f937945d77",
+      "title": "[詳報-2026식품소비행태] ① 고물가 시대 식품 소비의 역설…무조건 줄이지 않고 선택적으로 바꾼다",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36735",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "소비자·시장",
+      "is_cvs": false,
+      "summary": [
+        "고물가 시대 식품 소비 패러다임이 일률적 절감에서 가치 중심의 선택적 조정으로 변화",
+        "간편식은 비용 절감 수단으로, 건강식은 지속 소비, 친환경식은 신중한 구매 태도 유지"
+      ],
+      "keywords": [
+        "간편식",
+        "고물가",
+        "가치소비"
+      ],
+      "kw_cats": {
+        "간편식": "food_cat",
+        "고물가": "trend",
+        "가치소비": "trend"
+      },
+      "date": "2026-12-31T10:47:00+00:00"
+    },
+    {
+      "id": "3352b28dd8db",
+      "title": "호르무즈 위기 뒤에도 석유·가스 수입 늘려야 하나: IEA 비롤이 말한 ‘스톡홀름 신드롬’ 경고",
+      "url": "https://vegilog.com/iea-birol-hormuz-crisis-stockholm-syndrome-fossil-imports/",
+      "source": "베지로그",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "IEA 파티 비롤 사무총장이 호르무즈 위기 이후 석유·가스 수입처를 다변화하는 움직임을 '스톡홀름 신드롬'에 비유하며 경고함",
+        "에너지 안보를 위해 화석연료 의존도를 높이는 대신 전기화 및 자국 내 전력 시스템 전환을 가속화해야 한다고 강조"
+      ],
+      "keywords": [
+        "에너지 전환"
+      ],
+      "kw_cats": {
+        "에너지 전환": "trend"
+      },
+      "date": "2026-12-31T10:05:31+00:00"
+    },
+    {
+      "id": "a3ade5edaa31",
+      "title": "[신년사] 임이자 의원 “상주·문경 국비 2080여억원 확보…지역경제 활력”",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211140",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "임이자 의원, 상주·문경 지역 경제 활성화를 위한 2027년 국비 2080여억 원 확보",
+        "민생경제 회복 및 지역 생활 인프라 확충을 위한 예산 투입 계획"
+      ],
+      "keywords": [
+        "상주",
+        "문경",
+        "신년사",
+        "임이자",
+        "의원"
+      ],
+      "kw_cats": {},
+      "date": "2026-12-31T09:10:06+00:00"
+    },
+    {
+      "id": "c6d77a77bc9b",
+      "title": "농식품부 “동물복지진흥원 2027년 설립 차질 없이 추진”",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36978",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "농식품부, 동물복지진흥원 2027년 설립 목표 차질 없이 추진",
+        "설립 준비 예산 10억 확보 및 동물복지기본법 제정안 법안소위 의결 완료"
+      ],
+      "keywords": [
+        "동물복지"
+      ],
+      "kw_cats": {
+        "동물복지": "trend"
+      },
+      "date": "2026-12-31T09:00:00+00:00"
+    },
+    {
+      "id": "a50cdf58eda5",
+      "title": "[결산-농소모가 뽑은 2026 식품소비 7대 이슈] 넓어진 식탁, 흔들리는 신뢰…식품산업의 새 경쟁력은 ‘안심’",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36977",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "소비자·시장",
+      "is_cvs": false,
+      "summary": [
+        "2026년 식품 소비 시장은 편리함과 불안이 공존하며, 소비자 신뢰 회복이 핵심 경쟁력으로 부상",
+        "수입식품 안전, 원재료 가격 담합, 고물가 및 이상기후 등 식품 산업을 둘러싼 복합적 위기 요인 증대"
+      ],
+      "keywords": [
+        "식품 소비 트렌드",
+        "식품 안전"
+      ],
+      "kw_cats": {
+        "식품 소비 트렌드": "trend",
+        "식품 안전": "trend"
+      },
+      "date": "2026-12-31T08:42:00+00:00"
+    },
+    {
+      "id": "bd305f90abb4",
+      "title": "12월 소비자물가 2.9% 상승…가공식품 물가는 4% 뛰었다",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211139",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "12월 가공식품 물가 4.0% 상승하며 전체 소비자물가 상승률 상회",
+        "농축수산물 가격 하락폭 축소로 인해 전체 소비자물가 상승세 4개월 만에 확대"
+      ],
+      "keywords": [
+        "소비자물",
+        "가공식품",
+        "물가",
+        "상승",
+        "뛰었다"
+      ],
+      "kw_cats": {},
+      "date": "2026-12-31T08:26:13+00:00"
+    },
+    {
+      "id": "c1cff5a0cd39",
+      "title": "[신년사] 주철현 의원 “K-푸드 성장 위해 국산 농수산물 활용 확대해야”",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211138",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "K-푸드 세계적 인기와 국내 식품기업 성장 및 농어업인 소득 증대 연계 강조",
+        "K-푸드 경쟁력 강화를 위해 국산 농수산물 활용 확대 필요성 제기"
+      ],
+      "keywords": [
+        "K-푸드",
+        "국산 농수산물"
+      ],
+      "kw_cats": {
+        "K-푸드": "trend",
+        "국산 농수산물": "ingredient"
+      },
+      "date": "2026-12-31T07:55:50+00:00"
+    },
+    {
+      "id": "0f16f6fab288",
+      "title": "국회 연금특위, 구조개혁 합의 불발…민주당 “개혁 지속”",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211137",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "제22대 국회 연금개혁특별위원회, 1년 9개월간의 논의 끝에 구조개혁 합의 불발로 활동 종료",
+        "더불어민주당, 국민연금 국가 책임 강화 및 사각지대 해소를 중심으로 향후 개혁 논의 지속 방침"
+      ],
+      "keywords": [
+        "구조개혁",
+        "국회",
+        "합의",
+        "연금특위",
+        "불발"
+      ],
+      "kw_cats": {},
+      "date": "2026-12-31T07:49:58+00:00"
+    },
+    {
+      "id": "d9c111ba4bd5",
+      "title": "[신년사] 한상배 한국식품안전관리인증원장 “AI 해썹 평가관 구축 추진”",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211136",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "2027년까지 인공지능(AI) 기반 해썹(HACCP) 평가관 구축 추진",
+        "축산물 스마트 해썹 고도화 및 공공 할랄 인증 정착, 식품기업 수출 지원 강화"
+      ],
+      "keywords": [
+        "해썹",
+        "한국식품안전관리인증원"
+      ],
+      "kw_cats": {
+        "해썹": "trend",
+        "한국식품안전관리인증원": "brand"
+      },
+      "date": "2026-12-31T07:41:01+00:00"
+    },
+    {
+      "id": "2b7b61ddc59b",
+      "title": "[신년사] 장종태 의원 “먹거리 안전 강화·중소 식품기업 성장 지원”",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211135",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "장종태 의원, 2027년 신년사 통해 먹거리 안전 강화 의지 표명",
+        "농식품산업의 지속가능한 성장을 위한 중소 식품기업 지원 정책 추진"
+      ],
+      "keywords": [
+        "먹거리",
+        "신년사",
+        "장종태",
+        "의원",
+        "안전"
+      ],
+      "kw_cats": {},
+      "date": "2026-12-31T07:31:17+00:00"
+    },
+    {
+      "id": "1bb42735381b",
+      "title": "[신년사] 정명수 건기식협회장 “6조원대 넘어 수출산업으로 도약”",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211133",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "건강기능식품 산업의 6조 원대 시장 진입 및 지속 성장 강조",
+        "2027년까지 글로벌 경쟁력 강화 및 수출 산업으로의 도약 목표"
+      ],
+      "keywords": [
+        "건강기능식품",
+        "한국건강기능식품협회"
+      ],
+      "kw_cats": {
+        "건강기능식품": "food_cat",
+        "한국건강기능식품협회": "brand"
+      },
+      "date": "2026-12-31T07:28:27+00:00"
+    },
+    {
+      "id": "7d75a3ff46ae",
+      "title": "[신년사] 서미화 의원 “먹거리 안전·농식품산업 발전에 힘쓰겠다”",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211132",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "서미화 의원, 2027년 신년사 통해 먹거리 안전 및 농식품산업 발전 의지 표명",
+        "국민 건강과 직결된 먹거리 안전망 강화 및 농업 경제 활성화를 위한 의정활동 예고"
+      ],
+      "keywords": [
+        "의원",
+        "먹거리",
+        "신년사",
+        "서미화",
+        "안전"
+      ],
+      "kw_cats": {},
+      "date": "2026-12-31T07:26:33+00:00"
+    },
+    {
+      "id": "6d239dab6538",
+      "title": "[신년사] 이재용 식품안전정보원장 “AI·데이터로 식품안전관리 고도화”",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211130",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "식품안전정보원, 2027년까지 AI·데이터 기반의 선제적 식품안전관리 체계 고도화 추진",
+        "K-푸드 수출 규제 대응 지원 및 해외직구 식품 안전 관리 강화"
+      ],
+      "keywords": [
+        "식품안전정보원",
+        "K-푸드"
+      ],
+      "kw_cats": {
+        "식품안전정보원": "brand",
+        "K-푸드": "trend"
+      },
+      "date": "2026-12-31T07:24:24+00:00"
+    },
+    {
+      "id": "eaff592e406a",
+      "title": "[신년사] 정은경 복지부 장관 “소득보장 강화·돌봄 국가책임 확대”",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211129",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "보건복지부의 2027년까지의 소득보장 강화 및 돌봄 국가책임 확대 정책 발표",
+        "국민의 생명과 일상을 지키기 위한 보건복지 체계 구축 및 정책 역량 집중"
+      ],
+      "keywords": [
+        "장관",
+        "신년사",
+        "정은경",
+        "소득보장",
+        "강화"
+      ],
+      "kw_cats": {},
+      "date": "2026-12-31T07:21:54+00:00"
+    },
+    {
+      "id": "c2d7d723eee9",
+      "title": "[신년사] 김명식 진천군수 “농업인 월급제 시행해 농가소득 안정”",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211128",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "진천군, 농업인 월급제 시행을 통한 농가 소득 안정화 추진",
+        "온라인 농산물 유통체계 확대를 통한 농촌 경제 활성화 도모"
+      ],
+      "keywords": [
+        "신년사",
+        "김명식",
+        "진천군수",
+        "농업인",
+        "월급제"
+      ],
+      "kw_cats": {},
+      "date": "2026-12-31T07:19:19+00:00"
+    },
+    {
+      "id": "cd9d2f301e43",
+      "title": "[신년사] 이기홍 대한한돈협회장 “가축분뇨자원화진흥법 제정 추진”",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211127",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "대한한돈협회, 양돈농가 경영 안정 및 생산성 향상을 위한 제도 개선 추진",
+        "가축분뇨자원화진흥법 제정 및 축사시설 현대화, 세제 지원 확대 계획"
+      ],
+      "keywords": [
+        "대한한돈협회"
+      ],
+      "kw_cats": {
+        "대한한돈협회": "brand"
+      },
+      "date": "2026-12-31T07:17:26+00:00"
+    },
+    {
+      "id": "96089da3ed17",
+      "title": "[신년사] 김선교 의원 “식품산업 발전 가로막는 불합리한 제도 개선”",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211126",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "식품산업 발전을 저해하는 불합리한 제도 개선 추진",
+        "국내 식품산업의 글로벌 경쟁력 강화 강조"
+      ],
+      "keywords": [
+        "식품산업",
+        "신년사",
+        "의원",
+        "김선교",
+        "발전"
+      ],
+      "kw_cats": {},
+      "date": "2026-12-31T07:14:35+00:00"
+    },
+    {
+      "id": "4dfc7b7b0a1a",
+      "title": "기능성 농산물 표시제 ‘입법 2라운드’…윤준병, 식품표시광고법 개정 추진",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211131",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "기능성 농산물 표시제 도입을 둘러싼 농식품부와 식약처 간의 부처 갈등 심화",
+        "농수산물 품질관리법 개정안의 이중규제 논란으로 인한 입법 추진 과정의 난항"
+      ],
+      "keywords": [
+        "기능성 농산물"
+      ],
+      "kw_cats": {
+        "기능성 농산물": "ingredient"
+      },
+      "date": "2026-12-31T07:12:32+00:00"
+    },
+    {
+      "id": "936c05cb12a0",
+      "title": "프랜차이즈 가맹점 36만 개 육박…점포당 매출은 뒷걸음",
+      "url": "http://www.foodbank.co.kr/news/articleView.html?idxno=69016",
+      "source": "식품외식경제",
+      "lang": "ko",
+      "category": "소비자·시장",
+      "is_cvs": false,
+      "summary": [
+        "국내 프랜차이즈 가맹점 수 36만 개 육박, 전체 매출은 125조 원 돌파",
+        "전체 점포 수 증가에도 불구하고 점포당 매출은 감소세, 업종별 성장 양극화 심화"
+      ],
+      "keywords": [
+        "한식",
+        "치킨",
+        "피자",
+        "햄버거"
+      ],
+      "kw_cats": {
+        "한식": "food_cat",
+        "치킨": "food_cat",
+        "피자": "food_cat",
+        "햄버거": "food_cat"
+      },
+      "date": "2026-12-31T06:44:00+00:00"
+    },
+    {
+      "id": "fef7c9cebaf4",
+      "title": "엔제리너스, 딸기 담은 겨울 신메뉴 7종",
+      "url": "https://cooknchefnews.com/news/view/1065586410666586",
+      "source": "쿡앤셰프",
+      "lang": "ko",
+      "category": "신제품·NPD",
+      "is_cvs": false,
+      "summary": [
+        "엔제리너스, 국산 딸기 활용 겨울 시즌 신메뉴 7종(음료 5종, 케이크 2종) 출시",
+        "청년 농부 상생 프로젝트 '맛:잇다'의 일환으로 농가 판로 확대 및 상생 도모"
+      ],
+      "keywords": [
+        "딸기",
+        "엔제리너스",
+        "겨울 시즌 메뉴"
+      ],
+      "kw_cats": {
+        "딸기": "ingredient",
+        "엔제리너스": "brand",
+        "겨울 시즌 메뉴": "food_cat"
+      },
+      "date": "2026-12-31T06:14:01+00:00"
+    },
+    {
+      "id": "9d20893e292b",
+      "title": "‘차승원의 진짜 제육볶음’ 간편식",
+      "url": "https://cooknchefnews.com/news/view/1065586320648142",
+      "source": "쿡앤셰프",
+      "lang": "ko",
+      "category": "신제품·NPD",
+      "is_cvs": false,
+      "summary": [
+        "아워홈, 예능 프로그램 '편스토랑'과 협업한 '차승원의 진짜 제육볶음' 냉동 간편식 출시",
+        "돼지 앞다리살을 활용해 식감을 살리고 특제 다대기로 맛을 낸 HMR 제품군 확대"
+      ],
+      "keywords": [
+        "HMR",
+        "아워홈",
+        "편스토랑",
+        "제육볶음"
+      ],
+      "kw_cats": {
+        "HMR": "food_cat",
+        "아워홈": "brand",
+        "편스토랑": "brand",
+        "제육볶음": "food_cat"
+      },
+      "date": "2026-12-31T06:13:19+00:00"
+    },
+    {
+      "id": "dfe59d3608d0",
+      "title": "CU, 해장국·핫초코 원컵 출시",
+      "url": "https://cooknchefnews.com/news/view/1065579305755650",
+      "source": "쿡앤셰프",
+      "lang": "ko",
+      "category": "신제품·NPD",
+      "is_cvs": true,
+      "summary": [
+        "CU가 겨울철 한파를 겨냥해 '해장한컵(북어, 어묵)' 신제품을 출시함",
+        "한파 기간 원컵류 및 따뜻한 즉석식품 매출이 전주 대비 17.8% 증가하며 수요 확인"
+      ],
+      "keywords": [
+        "해장한컵",
+        "북어",
+        "어묵",
+        "CU",
+        "겨울철"
+      ],
+      "kw_cats": {
+        "해장한컵": "food_cat",
+        "북어": "ingredient",
+        "어묵": "ingredient",
+        "CU": "brand",
+        "겨울철": "trend"
+      },
+      "date": "2026-12-31T06:12:47+00:00"
+    },
+    {
+      "id": "1797f84fa165",
+      "title": "스타벅스, 누룽지 풍미 담은 신년 음료",
+      "url": "https://cooknchefnews.com/news/view/1065579055807467",
+      "source": "쿡앤셰프",
+      "lang": "ko",
+      "category": "신제품·NPD",
+      "is_cvs": false,
+      "summary": [
+        "스타벅스 코리아, 2027년 신년 음료 '뉴이어 라이스 크림 라떼' 출시",
+        "국내산 쌀 누룽지 소스를 활용한 구수한 풍미와 복을 기원하는 쌀알 토핑이 특징"
+      ],
+      "keywords": [
+        "뉴이어 라이스 크림 라떼",
+        "누룽지",
+        "스타벅스"
+      ],
+      "kw_cats": {
+        "뉴이어 라이스 크림 라떼": "food_cat",
+        "누룽지": "ingredient",
+        "스타벅스": "brand"
+      },
+      "date": "2026-12-31T06:12:26+00:00"
+    },
+    {
+      "id": "c8f5022ea621",
+      "title": "GMO 완전표시제 시행 첫날…시민단체, 전 품목 확대 촉구",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211125",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "간장, 당류, 식용유지류 대상 GMO 완전표시제 시행",
+        "시민단체, 표시 대상 전 품목 확대 및 비의도적 혼입 허용 기준 강화 촉구"
+      ],
+      "keywords": [
+        "GMO",
+        "완전표시제"
+      ],
+      "kw_cats": {
+        "GMO": "ingredient",
+        "완전표시제": "trend"
+      },
+      "date": "2026-12-31T06:12:25+00:00"
+    },
+    {
+      "id": "92963f220dc4",
+      "title": "‘수라학교’…운영기관 5곳 모집",
+      "url": "https://cooknchefnews.com/news/view/1065576775387728",
+      "source": "쿡앤셰프",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "농식품부와 한식진흥원이 한식 전문인력 양성을 위한 '민관협력형 수라학교' 운영기관 5곳 모집",
+        "한식을 일시적 유행이 아닌 지속 가능한 글로벌 식문화로 정착시키기 위한 국가 정책 사업"
+      ],
+      "keywords": [
+        "한식",
+        "K-푸드"
+      ],
+      "kw_cats": {
+        "한식": "trend",
+        "K-푸드": "trend"
+      },
+      "date": "2026-12-31T06:10:52+00:00"
+    },
+    {
+      "id": "dbe587eba6f2",
+      "title": "KFC, 새해 첫 협업 ‘폼폼푸린’",
+      "url": "https://cooknchefnews.com/news/view/1065552840245947",
+      "source": "쿡앤셰프",
+      "lang": "ko",
+      "category": "신제품·NPD",
+      "is_cvs": false,
+      "summary": [
+        "KFC, 산리오 캐릭터 '폼폼푸린' 탄생 30주년 기념 협업 진행",
+        "치즈 풍미를 강조한 '올댓치즈' 시리즈 신메뉴 6종 및 한정판 굿즈 출시"
+      ],
+      "keywords": [
+        "KFC",
+        "폼폼푸린",
+        "치즈",
+        "올댓치즈보울"
+      ],
+      "kw_cats": {
+        "KFC": "brand",
+        "폼폼푸린": "brand",
+        "치즈": "ingredient",
+        "올댓치즈보울": "food_cat"
+      },
+      "date": "2026-12-31T06:10:12+00:00"
+    },
+    {
+      "id": "a95d798f53e6",
+      "title": "이마트, ‘고래잇 페스타’ 개최",
+      "url": "https://cooknchefnews.com/news/view/1065616837275320",
+      "source": "쿡앤셰프",
+      "lang": "ko",
+      "category": "채널·유통",
+      "is_cvs": false,
+      "summary": [
+        "이마트, 새해 첫 대규모 할인 행사 ‘고래잇 페스타’ 개최",
+        "한우, 호주산 찜갈비, 가정용 사과 등 신선식품 최대 50% 할인"
+      ],
+      "keywords": [
+        "이마트",
+        "한우",
+        "찜갈비"
+      ],
+      "kw_cats": {
+        "이마트": "brand",
+        "한우": "food_cat",
+        "찜갈비": "food_cat"
+      },
+      "date": "2026-12-31T06:09:32+00:00"
+    },
+    {
+      "id": "ea4fc116a6d7",
+      "title": "2026년 외식업계 10대 뉴스, “역대급 불황에 자영업 위기 심화”",
+      "url": "http://www.foodbank.co.kr/news/articleView.html?idxno=69014",
+      "source": "식품외식경제",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "배달앱 수수료, 원가 상승, 차액가맹금 소송 등 외식업계의 수익성 악화와 경영 위기 심화",
+        "디저트 열풍과 K-외식의 글로벌 확장 등 시장의 변화와 지속 가능한 수익 모델에 대한 고민 증대"
+      ],
+      "keywords": [
+        "디저트",
+        "K-외식"
+      ],
+      "kw_cats": {
+        "디저트": "food_cat",
+        "K-외식": "trend"
+      },
+      "date": "2026-12-31T06:09:00+00:00"
+    },
+    {
+      "id": "0b2801afbdf2",
+      "title": "한식진흥원, ‘한국의 술’ 발간",
+      "url": "https://cooknchefnews.com/news/view/1065590317433158",
+      "source": "쿡앤셰프",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "농식품부와 한식진흥원이 우리 술의 역사, 문화, 양조기술을 집대성한 총서 '한국의 술' 발간",
+        "한식의 문화적 가치를 계승하고 국내외에 알리기 위한 한식 문화자원 발굴 사업의 일환"
+      ],
+      "keywords": [
+        "전통주",
+        "한식진흥원"
+      ],
+      "kw_cats": {
+        "전통주": "food_cat",
+        "한식진흥원": "brand"
+      },
+      "date": "2026-12-31T06:08:52+00:00"
+    },
+    {
+      "id": "eb37f8a840f2",
+      "title": "크리스피크림, 양 모양 도넛",
+      "url": "https://cooknchefnews.com/news/view/1065573169761405",
+      "source": "쿡앤셰프",
+      "lang": "ko",
+      "category": "신제품·NPD",
+      "is_cvs": false,
+      "summary": [
+        "크리스피크림 도넛, 2027년 정미년 맞이 신년 도넛 4종 출시",
+        "양과 목장을 모티브로 한 디자인과 재치 있는 덕담을 담은 제품명으로 선물 수요 공략"
+      ],
+      "keywords": [
+        "크리스피크림 도넛",
+        "도넛",
+        "우유크림",
+        "초콜릿"
+      ],
+      "kw_cats": {
+        "크리스피크림 도넛": "brand",
+        "도넛": "food_cat",
+        "우유크림": "ingredient",
+        "초콜릿": "ingredient"
+      },
+      "date": "2026-12-31T06:07:30+00:00"
+    },
+    {
+      "id": "165bfd20f488",
+      "title": "상하목장 우유 담은 제품 4종",
+      "url": "https://cooknchefnews.com/news/view/1065572926090281",
+      "source": "쿡앤셰프",
+      "lang": "ko",
+      "category": "신제품·NPD",
+      "is_cvs": false,
+      "summary": [
+        "뚜레쥬르와 상하목장 협업을 통한 유기농 우유 활용 신제품 4종 출시",
+        "2027년 정미년 새해를 겨냥한 양 모티브의 시즌 한정 제품 기획"
+      ],
+      "keywords": [
+        "뚜레쥬르",
+        "상하목장",
+        "유기농 우유",
+        "베이커리"
+      ],
+      "kw_cats": {
+        "뚜레쥬르": "brand",
+        "상하목장": "brand",
+        "유기농 우유": "ingredient",
+        "베이커리": "food_cat"
+      },
+      "date": "2026-12-31T06:06:47+00:00"
+    },
+    {
+      "id": "259226e4ea8a",
+      "title": "이소희 의원, 첫 국정감사서 국민의힘 우수의원 ‘3관왕’",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211124",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "국민의힘 이소희 의원, 2026 국정감사 우수의원 선정",
+        "보건복지위원회 소속으로 국정감사 활동 공로 인정받아 3관왕 달성"
+      ],
+      "keywords": [
+        "의원",
+        "국정감사",
+        "국민의힘",
+        "이소희",
+        "우수의원"
+      ],
+      "kw_cats": {},
+      "date": "2026-12-31T06:03:40+00:00"
+    },
+    {
+      "id": "f46ef34e3b02",
+      "title": "오픈런과 폐업 사이, 생존을 위한 2027 외식 트렌드",
+      "url": "https://cooknchefnews.com/news/view/1065565508779093",
+      "source": "쿡앤셰프",
+      "lang": "ko",
+      "category": "채널·유통",
+      "is_cvs": false,
+      "summary": [
+        "2026년 외식업계의 양극화 현상 심화",
+        "오픈런과 예약 경쟁이 치열한 인기 매장과 경영난으로 폐업하는 매장의 대비"
+      ],
+      "keywords": [
+        "외식",
+        "오픈런"
+      ],
+      "kw_cats": {
+        "외식": "trend",
+        "오픈런": "trend"
+      },
+      "date": "2026-12-31T06:02:13+00:00"
+    },
+    {
+      "id": "4fd1e53a2ffd",
+      "title": "[2026 연말결산] 신메뉴 열풍부터 장사의 본질까지…쿡앤셰프에서 가장 많이 읽힌 기사 TOP 10",
+      "url": "https://cooknchefnews.com/news/view/1065606378321205",
+      "source": "쿡앤셰프",
+      "lang": "ko",
+      "category": "소비자·시장",
+      "is_cvs": false,
+      "summary": [
+        "2026년 쿡앤셰프 결산 결과, 메가MGC커피의 저당·디저트 신메뉴가 가장 높은 독자 관심을 받음",
+        "식음료 시장의 핵심 키워드로 신메뉴 흥행, 건강 식재료(두릅), 장사의 본질에 대한 가치 조명"
+      ],
+      "keywords": [
+        "메가MGC커피",
+        "저당",
+        "디저트",
+        "두릅"
+      ],
+      "kw_cats": {
+        "메가MGC커피": "brand",
+        "저당": "trend",
+        "디저트": "food_cat",
+        "두릅": "ingredient"
+      },
+      "date": "2026-12-31T06:01:10+00:00"
+    },
+    {
+      "id": "190c732c48d4",
+      "title": "[시네마테이블] 지구가 멸망하더라도 애플파이 한조각 &lt;돈룩업&gt;",
+      "url": "https://cooknchefnews.com/news/view/1065587095031535",
+      "source": "쿡앤셰프",
+      "lang": "ko",
+      "category": "소비자·시장",
+      "is_cvs": false,
+      "summary": [
+        "죽음을 앞둔 마지막 식사라는 상황을 통해 음식에 담긴 개인적 사연과 의미를 조명함",
+        "영화 '돈 룩 업' 속 애플파이를 매개로 음식과 삶의 가치에 대한 인문학적 접근"
+      ],
+      "keywords": [
+        "애플파이",
+        "마지막 식사"
+      ],
+      "kw_cats": {
+        "애플파이": "food_cat",
+        "마지막 식사": "trend"
+      },
+      "date": "2026-12-31T06:00:32+00:00"
+    },
+    {
+      "id": "404aa4c0e8c1",
+      "title": "[신년사] 전재수 부산시장 “2027년 대한민국 해양수도로 자리매김”",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211121",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "부산시, 2027년 대한민국 해양수도 도약을 위한 산업 기반 확충 및 문화·관광 경쟁력 강화 추진",
+        "북항 돔아레나 유치 성공을 통해 북항을 대한민국의 문화 심장으로 육성 계획"
+      ],
+      "keywords": [
+        "대한민국",
+        "신년사",
+        "전재수",
+        "부산시장",
+        "해양수도"
+      ],
+      "kw_cats": {},
+      "date": "2026-12-31T06:00:28+00:00"
+    },
+    {
+      "id": "9bb199558bdc",
+      "title": "[신년사] 송진선 대한영양사협회장 “AI 시대 영양사 전문성 강화”",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211119",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "대한영양사협회, AI 및 디지털 기술 도입을 통한 급식·영양관리 환경 변화 대응",
+        "영양사 전문성 강화 및 국민 건강 식생활 실천 지원 의지 표명"
+      ],
+      "keywords": [
+        "대한영양사협회",
+        "디지털 영양관리"
+      ],
+      "kw_cats": {
+        "대한영양사협회": "brand",
+        "디지털 영양관리": "trend"
+      },
+      "date": "2026-12-31T05:59:16+00:00"
+    },
+    {
+      "id": "4b1c8ba5f9d5",
+      "title": "[신년사] 서병륜 콜드체인협회장 “냉매 규제 강화…설비 교체 지원 절실”",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211123",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "냉매 규제 강화에 따른 노후 냉장·냉동 설비 교체 필요성 대두",
+        "영세 콜드체인 업체를 위한 정부의 설비 교체 비용 지원 촉구"
+      ],
+      "keywords": [
+        "한국콜드체인협회",
+        "콜드체인"
+      ],
+      "kw_cats": {
+        "한국콜드체인협회": "brand",
+        "콜드체인": "trend"
+      },
+      "date": "2026-12-31T05:57:26+00:00"
+    },
+    {
+      "id": "9448de559708",
+      "title": "농협 5000억원 추징 논란…송옥주 의원, 추가이자 손금 인정 추진",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211122",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "국세청이 농협중앙회의 상호금융 추가이자를 잉여금 배당으로 간주해 5000억 원 규모의 세금 추징 검토",
+        "농업계 반발에 따라 국회에서 추가이자의 법적 성격을 '이자'로 명확히 하고 손금 인정을 추진 중"
+      ],
+      "keywords": [
+        "농협중앙회"
+      ],
+      "kw_cats": {
+        "농협중앙회": "brand"
+      },
+      "date": "2026-12-31T05:52:43+00:00"
+    },
+    {
+      "id": "d4f5f1a92a5a",
+      "title": "[이슈브리핑]송년회 줄고 술잔도 가벼워졌다…주류업계, 2027년 생존전략은?",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211120",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "소비자·시장",
+      "is_cvs": false,
+      "summary": [
+        "고물가와 건강 중시 문화로 인해 송년회 등 술자리 문화가 축소 및 간소화되는 추세",
+        "주류 소비 패턴 변화에 따른 주류업계의 2027년 생존 전략 모색 필요"
+      ],
+      "keywords": [
+        "송년회",
+        "주류"
+      ],
+      "kw_cats": {
+        "송년회": "trend",
+        "주류": "food_cat"
+      },
+      "date": "2026-12-31T05:39:40+00:00"
+    },
+    {
+      "id": "61a85432a259",
+      "title": "[신년사] 박수진 축평원장 “2027년 소 등급판정 전량 AI 적용”",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211117",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "축산물품질평가원, 2027년까지 소 등급판정 전량 AI 도입",
+        "축산물 이력관리 고도화 및 스마트축산 확산을 통한 디지털 전환 가속화"
+      ],
+      "keywords": [
+        "박수진",
+        "등급판정",
+        "신년사",
+        "축평원장",
+        "전량"
+      ],
+      "kw_cats": {},
+      "date": "2026-12-31T05:38:38+00:00"
+    },
+    {
+      "id": "5484b744937e",
+      "title": "[신년사] 박용갑 의원 “희귀질환자 특수식 안정 공급·식품 부당광고 근절”",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211116",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "희귀질환자용 특수식의 안정적인 공급 체계 마련 추진",
+        "식품 부당광고 근절을 통한 국민 건강권 보호 및 제도 개선 의지"
+      ],
+      "keywords": [
+        "특수식"
+      ],
+      "kw_cats": {
+        "특수식": "food_cat"
+      },
+      "date": "2026-12-31T05:35:15+00:00"
+    },
+    {
+      "id": "23ba0d91d276",
+      "title": "[신년사] 이만희 국회 보건복지위원장 “농축수산물 제값 받도록 지원”",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211118",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "이만희 국회 보건복지위원장, 농축수산물 제값 받기 위한 국회 차원의 지원 약속",
+        "식품기업의 우수한 원료 확보 및 글로벌 시장 경쟁력 강화 지원 의지 표명"
+      ],
+      "keywords": [
+        "국회",
+        "이만희",
+        "보건복지위원",
+        "농축수산물",
+        "제값"
+      ],
+      "kw_cats": {},
+      "date": "2026-12-31T05:31:58+00:00"
+    },
+    {
+      "id": "c9c762926f32",
+      "title": "2027년 외식 키워드 ‘슬림 다이닝·멀티 텍스쳐’…‘가성비·취향’ 중요",
+      "url": "http://www.foodbank.co.kr/news/articleView.html?idxno=69013",
+      "source": "식품외식경제",
+      "lang": "ko",
+      "category": "소비자·시장",
+      "is_cvs": false,
+      "summary": [
+        "한국농수산식품유통공사(aT)가 2027년 외식 트렌드 10대 키워드로 '슬림 다이닝'과 '멀티 텍스쳐'를 선정",
+        "소비자는 가성비와 브랜드 정체성을 중시하며, 외식업계는 경영 전반의 혁신과 변화를 요구받는 추세"
+      ],
+      "keywords": [
+        "슬림 다이닝",
+        "멀티 텍스쳐",
+        "가성비"
+      ],
+      "kw_cats": {
+        "슬림 다이닝": "trend",
+        "멀티 텍스쳐": "trend",
+        "가성비": "trend"
+      },
+      "date": "2026-12-31T05:30:00+00:00"
+    },
+    {
+      "id": "0e5143b9f3aa",
+      "title": "해수부, 1월 수산물에 홍합·뱀장어…어촌 여행지는 진도·거제",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211112",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "해양수산부, 1월 이달의 수산물로 홍합과 뱀장어 선정",
+        "겨울철 제철 수산물 홍보 및 지역 어촌 관광 활성화 도모"
+      ],
+      "keywords": [
+        "홍합",
+        "뱀장어"
+      ],
+      "kw_cats": {
+        "홍합": "ingredient",
+        "뱀장어": "ingredient"
+      },
+      "date": "2026-12-31T05:21:23+00:00"
+    },
+    {
+      "id": "dc4ab00f2e52",
+      "title": "[신년사] 함선옥 한국급식학회장 “K-푸드, 세계인의 일상에 스며들어야”",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211114",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "K-푸드의 글로벌 경쟁력 강화를 위한 식재료와 레스토랑 연계 식문화 확산 강조",
+        "K-푸드 표준화 및 지속가능한 식재료 조달 체계 구축 필요성 제언"
+      ],
+      "keywords": [
+        "K-푸드"
+      ],
+      "kw_cats": {
+        "K-푸드": "trend"
+      },
+      "date": "2026-12-31T05:20:09+00:00"
+    },
+    {
+      "id": "c0605eda1693",
+      "title": "[신년사] 민경천 전국한우협회장 “한우법 결실, 농가에 돌아가야”",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211115",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "한우법 시행에 따른 농가 경영안정 대책 마련 강조",
+        "농가 자율적 수급 조절을 통한 한우 시장 안정화 도모"
+      ],
+      "keywords": [
+        "한우"
+      ],
+      "kw_cats": {
+        "한우": "food_cat"
+      },
+      "date": "2026-12-31T05:18:27+00:00"
+    },
+    {
+      "id": "f8436c3be730",
+      "title": "[신년사] 문금주 의원 “글로벌 식품 규제에 한발 앞서 대응”",
+      "url": "https://www.foodtoday.or.kr/news/article.html?no=211113",
+      "source": "푸드투데이",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "문금주 의원, 2027년 농식품산업 현장 애로사항 해결 및 지속가능성 확보 강조",
+        "글로벌 식품 규제 변화에 대한 선제적 대응 및 수출 경쟁력 강화 추진"
+      ],
+      "keywords": [
+        "농식품산업"
+      ],
+      "kw_cats": {
+        "농식품산업": "trend"
+      },
+      "date": "2026-12-31T05:10:49+00:00"
+    },
+    {
+      "id": "0eb171b1dd5b",
+      "title": "2026년 식품업계 10대 뉴스, “설탕·밀가루·전분 담합 적발, GMO 완전표시제 전격 시행”",
+      "url": "http://www.foodbank.co.kr/news/articleView.html?idxno=69012",
+      "source": "식품외식경제",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "설탕, 밀가루, 전분 등 주요 원재료 담합 적발로 인한 대규모 과징금 부과",
+        "GMO 완전표시제 시행 및 고물가·수출 호조 등 2026년 식품업계 주요 이슈 결산"
+      ],
+      "keywords": [
+        "설탕",
+        "밀가루",
+        "전분",
+        "CJ제일제당",
+        "K-푸드"
+      ],
+      "kw_cats": {
+        "설탕": "ingredient",
+        "밀가루": "ingredient",
+        "전분": "ingredient",
+        "CJ제일제당": "brand",
+        "K-푸드": "trend"
+      },
+      "date": "2026-12-31T05:03:00+00:00"
+    },
+    {
+      "id": "d2fe69267d39",
+      "title": "[푸드아이콘 선정 2026년 식품산업 10대 뉴스] K-푸드의 빛과 그림자…성장의 내실을 묻다",
+      "url": "http://www.foodicon.co.kr/news/articleView.html?idxno=36974",
+      "source": "푸드아이콘",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "K-푸드 수출 사상 최대 실적 달성 및 글로벌 경쟁력 입증",
+        "기초 원재료 가격 담합 이슈로 인한 식품기업의 윤리경영 및 사회적 책임 대두",
+        "GMO 완전표시제 시행 및 HACCP의 디지털 전환 등 식품 안전 관리 체계 강화"
+      ],
+      "keywords": [
+        "K-푸드",
+        "GMO"
+      ],
+      "kw_cats": {
+        "K-푸드": "trend",
+        "GMO": "ingredient"
+      },
+      "date": "2026-12-31T04:28:00+00:00"
+    },
     {
       "id": "3795d1351126",
       "title": "[인사] 농촌진흥청",
@@ -141,6 +1468,28 @@
         "빵빠레": "food_cat"
       },
       "date": "2026-12-31T01:07:58+00:00"
+    },
+    {
+      "id": "104c0d06ddac",
+      "title": "12월 결산: 규제 변화, 원료 혁신 및 변화하는 식품 시장",
+      "url": "https://www.foodingredientsfirst.com/news/december-2026-food-ingredients-review.html",
+      "source": "Food Ingredients First",
+      "lang": "en",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "라틴 아메리카의 천연 식품 색소 제조 확대 및 중국의 바이오 제조 전략 강화",
+        "규제 및 공급망 압박 속에서 혁신을 꾀하는 글로벌 식품 원료 산업 동향"
+      ],
+      "keywords": [
+        "천연 식품 색소",
+        "바이오 제조"
+      ],
+      "kw_cats": {
+        "천연 식품 색소": "ingredient",
+        "바이오 제조": "ingredient"
+      },
+      "date": "2026-12-31T01:00:00+00:00"
     },
     {
       "id": "a9b330889f5f",
