@@ -1,7 +1,93 @@
 {
-  "updated": "2027-01-01T03:55:35.619750+00:00",
-  "total": 7,
+  "updated": "2027-01-02T03:21:27.697078+00:00",
+  "total": 11,
   "articles": [
+    {
+      "id": "a7af2973bd3c",
+      "title": "카페 간판의 ‘est. 2018’…가게가 시작된 해 뜻해",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=435593",
+      "source": "비건뉴스",
+      "lang": "ko",
+      "category": "브랜드·기업",
+      "is_cvs": false,
+      "summary": [
+        "카페 간판의 'est.'는 'established'의 약자로 가게의 설립 연도를 의미함",
+        "브랜드의 역사와 정통성을 강조하기 위한 마케팅 요소로 활용됨"
+      ],
+      "keywords": [
+        "브랜드",
+        "카페"
+      ],
+      "kw_cats": {
+        "브랜드": "brand",
+        "카페": "food_cat"
+      },
+      "date": "2027-01-02T02:37:21+00:00"
+    },
+    {
+      "id": "4d9930d2a4bf",
+      "title": "기후변화가 철새·나비·고래 이동을 흔드는 이유는 무엇인가",
+      "url": "https://vegilog.com/climate-change-migratory-animals-risk/",
+      "source": "베지로그",
+      "lang": "ko",
+      "category": "산업·정책",
+      "is_cvs": false,
+      "summary": [
+        "기후변화로 인한 생태계 교란이 이동성 동물의 서식지 및 먹이 사슬에 위협을 가함",
+        "생태계 서비스 변화가 장기적으로 식량 자원 및 지역 경제에 연쇄적인 타격을 줄 수 있음"
+      ],
+      "keywords": [
+        "기후변화"
+      ],
+      "kw_cats": {
+        "기후변화": "trend"
+      },
+      "date": "2027-01-01T14:38:41+00:00"
+    },
+    {
+      "id": "8a0d9d3a9f5e",
+      "title": "새해 복은 어떤 맛일까? 음식에 담은 소망",
+      "url": "https://cooknchefnews.com/news/view/1065619479933231",
+      "source": "쿡앤셰프",
+      "lang": "ko",
+      "category": "소비자·시장",
+      "is_cvs": false,
+      "summary": [
+        "새해를 맞아 음식에 건강과 복을 기원하는 의미를 담는 식문화 트렌드",
+        "떡국 등 전통 음식을 통해 무병장수와 풍요를 바라는 소비자들의 상징적 소비 심리"
+      ],
+      "keywords": [
+        "떡국",
+        "새해 음식"
+      ],
+      "kw_cats": {
+        "떡국": "food_cat",
+        "새해 음식": "trend"
+      },
+      "date": "2027-01-01T06:01:40+00:00"
+    },
+    {
+      "id": "a12d05c9116f",
+      "title": "[마실 인문학] 겨울에 빚어 봄을 기다리는 술, 청명주",
+      "url": "https://cooknchefnews.com/news/view/1065608619708718",
+      "source": "쿡앤셰프",
+      "lang": "ko",
+      "category": "식재료·원료",
+      "is_cvs": false,
+      "summary": [
+        "충주 청명주의 전통적인 양조 방식과 시기적 특성 소개",
+        "절기(청명)와 연계한 전통주 제조 문화 및 인문학적 가치 조명"
+      ],
+      "keywords": [
+        "청명주",
+        "전통주"
+      ],
+      "kw_cats": {
+        "청명주": "food_cat",
+        "전통주": "food_cat"
+      },
+      "date": "2027-01-01T06:00:42+00:00"
+    },
     {
       "id": "a6271837d35f",
       "title": "1월 1일 캐시워크·캐시닥 퀴즈 정답…정관장·멜라듀스 등",
